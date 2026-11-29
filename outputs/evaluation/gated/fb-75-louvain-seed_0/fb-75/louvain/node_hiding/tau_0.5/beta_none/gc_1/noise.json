@@ -1,0 +1,30 @@
+{
+  "zero_edit_hidden": [
+    0.23,
+    0.28,
+    0.32,
+    0.28,
+    0.24
+  ],
+  "n": 100,
+  "Agent": {
+    "sr": 0.58,
+    "failures": 42,
+    "false_stops": 42
+  },
+  "Random": {
+    "sr": 0.45,
+    "failures": 55,
+    "false_stops": 55
+  },
+  "Trivial": {
+    "sr": 0.65,
+    "failures": 35,
+    "false_stops": 34
+  },
+  "both_hidden": {
+    "n": 49,
+    "agent_edits": 8.040816326530612,
+    "trivial_edits": 7.938775510204081
+  }
+}

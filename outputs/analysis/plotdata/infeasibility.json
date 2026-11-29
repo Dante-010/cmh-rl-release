@@ -1,0 +1,101 @@
+[
+ {
+  "dataset": "celegans",
+  "alg": "louvain",
+  "budget": 14,
+  "n_tail": 35,
+  "agent_tail": 0.9428571428571428,
+  "agent_fits": 0.9923664122137404,
+  "seeds": 1,
+  "trivial_tail": 0.7142857142857143,
+  "trivial_fits": 0.9885496183206107
+ },
+ {
+  "dataset": "email",
+  "alg": "louvain",
+  "budget": 32,
+  "n_tail": 88,
+  "agent_tail": 0.6931818181818182,
+  "agent_fits": 1.0,
+  "seeds": 1,
+  "trivial_tail": 0.7159090909090909,
+  "trivial_fits": 1.0
+ },
+ {
+  "dataset": "football",
+  "alg": "greedy",
+  "budget": 10,
+  "n_tail": 9,
+  "agent_tail": 1.0,
+  "agent_fits": 0.9880952380952381,
+  "seeds": 3,
+  "trivial_tail": 1.0,
+  "trivial_fits": 0.9017857142857143
+ },
+ {
+  "dataset": "polb",
+  "alg": "greedy",
+  "budget": 8,
+  "n_tail": 90,
+  "agent_tail": 0.9,
+  "agent_fits": 1.0,
+  "seeds": 3,
+  "trivial_tail": 0.13333333333333333,
+  "trivial_fits": 1.0
+ },
+ {
+  "dataset": "polb",
+  "alg": "louvain",
+  "budget": 8,
+  "n_tail": 30,
+  "agent_tail": 0.8,
+  "agent_fits": 0.9733333333333334,
+  "seeds": 1,
+  "trivial_tail": 0.3,
+  "trivial_fits": 1.0
+ },
+ {
+  "dataset": "polblogs",
+  "alg": "louvain",
+  "budget": 27,
+  "n_tail": 121,
+  "agent_tail": 0.8181818181818182,
+  "agent_fits": 0.989247311827957,
+  "seeds": 1,
+  "trivial_tail": 0.08264462809917356,
+  "trivial_fits": 1.0
+ },
+ {
+  "dataset": "vote",
+  "alg": "greedy",
+  "budget": 6,
+  "n_tail": 816,
+  "agent_tail": 0.6691176470588235,
+  "agent_fits": 0.9391778523489933,
+  "seeds": 8,
+  "trivial_tail": 0.4215686274509804,
+  "trivial_fits": 0.9899328859060402
+ },
+ {
+  "dataset": "vote",
+  "alg": "louvain",
+  "budget": 6,
+  "n_tail": 793,
+  "agent_tail": 0.5636822194199244,
+  "agent_fits": 0.9858745326132115,
+  "seeds": 8,
+  "trivial_tail": 0.42118537200504413,
+  "trivial_fits": 0.9792272538429581
+ },
+ {
+  "dataset": "words",
+  "alg": "louvain",
+  "budget": 7,
+  "n_tail": 7,
+  "agent_tail": 1.0,
+  "agent_fits": 1.0,
+  "seeds": 1,
+  "trivial_tail": 1.0,
+  "trivial_fits": 0.9904761904761905
+ }
+]

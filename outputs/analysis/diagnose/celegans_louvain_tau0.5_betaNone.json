@@ -1,0 +1,42 @@
+{
+  "cell": "celegans/louvain \u03c4=0.5 \u03b2=None (budget 44)",
+  "dataset": "celegans",
+  "alg": "louvain",
+  "tau": 0.5,
+  "beta": null,
+  "budget": 44,
+  "n_targets": 50,
+  "seed": 0,
+  "training_lift": [],
+  "detection_stability": {
+    "mean_sim": 0.5553513071566654,
+    "min_sim": 0.019417475728155338,
+    "spurious_success_rate": 0.39,
+    "reruns": 5,
+    "n_targets": 20
+  },
+  "one_step": {
+    "immediate_success_frac": 0.39507779769803664,
+    "sim_spread": 0.18739503824718373,
+    "best_vs_median_gap": 0.3429703003845617
+  },
+  "baselines": {
+    "random": {
+      "sr": 1.0,
+      "he": 0.5834421967337837,
+      "mean_steps": 5.48
+    },
+    "remove_first": {
+      "sr": 1.0,
+      "he": 0.6336073638580302,
+      "mean_steps": 3.9
+    },
+    "oracle": {
+      "sr": 1.0,
+      "he": 0.5705465776706454,
+      "mean_steps": 5.54
+    }
+  },
+  "headroom": 0.0,
+  "he_headroom": -0.012895619063138297
+}

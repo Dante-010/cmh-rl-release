@@ -1,0 +1,112 @@
+[
+ {
+  "dataset": "words",
+  "alg": "louvain",
+  "gen": 0.056905388962111614,
+  "n_gen": 2,
+  "home": -0.06289077526892639,
+  "n_home": 1,
+  "diff": 0.119796164231038,
+  "in_pool": true
+ },
+ {
+  "dataset": "football",
+  "alg": "louvain",
+  "gen": 0.024718915343915432,
+  "n_gen": 2,
+  "home": -0.017834054834054758,
+  "n_home": 1,
+  "diff": 0.04255297017797019,
+  "in_pool": true
+ },
+ {
+  "dataset": "vote",
+  "alg": "louvain",
+  "gen": 0.019108021448127233,
+  "n_gen": 2,
+  "home": 0.017852933981190755,
+  "n_home": 8,
+  "diff": 0.0012550874669364775,
+  "in_pool": true
+ },
+ {
+  "dataset": "words",
+  "alg": "greedy",
+  "gen": 0.009921293536839682,
+  "n_gen": 1,
+  "home": 0.0197965286444802,
+  "n_home": 8,
+  "diff": -0.009875235107640518,
+  "in_pool": true
+ },
+ {
+  "dataset": "polb",
+  "alg": "louvain",
+  "gen": 0.10010526321504584,
+  "n_gen": 2,
+  "home": 0.1163832479517262,
+  "n_home": 1,
+  "diff": -0.01627798473668035,
+  "in_pool": true
+ },
+ {
+  "dataset": "celegans",
+  "alg": "louvain",
+  "gen": 0.007626933135612496,
+  "n_gen": 2,
+  "home": 0.07209066065557174,
+  "n_home": 1,
+  "diff": -0.06446372751995924,
+  "in_pool": true
+ },
+ {
+  "dataset": "fb-75",
+  "alg": "louvain",
+  "gen": 0.016121396533518073,
+  "n_gen": 1,
+  "home": -0.04165465084339015,
+  "n_home": 1,
+  "diff": 0.057776047376908224,
+  "in_pool": false
+ },
+ {
+  "dataset": "email",
+  "alg": "louvain",
+  "gen": -0.019086838079239804,
+  "n_gen": 2,
+  "home": 0.000667236998407511,
+  "n_home": 1,
+  "diff": -0.019754075077647315,
+  "in_pool": false
+ },
+ {
+  "dataset": "pow",
+  "alg": "greedy",
+  "gen": 0.03083730158730158,
+  "n_gen": 1,
+  "home": 0.06546825396825395,
+  "n_home": 6,
+  "diff": -0.03463095238095237,
+  "in_pool": false
+ },
+ {
+  "dataset": "polblogs",
+  "alg": "louvain",
+  "gen": 0.1565112977545982,
+  "n_gen": 2,
+  "home": 0.24243800517237046,
+  "n_home": 1,
+  "diff": -0.08592670741777225,
+  "in_pool": false
+ },
+ {
+  "dataset": "kar",
+  "alg": "greedy",
+  "gen": -0.08905718954248368,
+  "n_gen": 1,
+  "home": 0.12983042846768336,
+  "n_home": 3,
+  "diff": -0.21888761801016704,
+  "in_pool": false
+ }
+]

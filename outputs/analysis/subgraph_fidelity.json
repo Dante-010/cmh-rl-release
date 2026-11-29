@@ -1,0 +1,154 @@
+[
+  {
+    "model": "vote-greedy-seed_0",
+    "dataset": "vote",
+    "alg": "greedy",
+    "beta": 1.0,
+    "K": 10,
+    "n": 178,
+    "sr_global": 0.7078651685393258,
+    "agreement": 0.7808988764044944,
+    "trivially_hidden": 0.39325842696629215,
+    "mean_subgraph": 592.0168539325842,
+    "worst_decile_sr": [
+      11.0,
+      18.0,
+      17,
+      0.29411764705882354
+    ],
+    "worst_decile_agreement": [
+      18.0,
+      92.0,
+      20,
+      0.6
+    ],
+    "sr_full": 0.9044943820224719,
+    "both": 126,
+    "only_full": 35,
+    "only_sub": 0,
+    "neither": 17,
+    "steps_outside": 0.0,
+    "eps_any_outside": 0.0,
+    "eps_first_outside": 0.0
+  },
+  {
+    "model": "vote-greedy-seed_0",
+    "dataset": "vote",
+    "alg": "greedy",
+    "beta": 1.0,
+    "K": 20,
+    "n": 178,
+    "sr_global": 0.7528089887640449,
+    "agreement": 0.8314606741573034,
+    "trivially_hidden": 0.29213483146067415,
+    "mean_subgraph": 663.1123595505618,
+    "worst_decile_sr": [
+      11.0,
+      18.0,
+      17,
+      0.29411764705882354
+    ],
+    "worst_decile_agreement": [
+      5.0,
+      7.0,
+      18,
+      0.6666666666666666
+    ],
+    "sr_full": 0.9044943820224719,
+    "both": 134,
+    "only_full": 27,
+    "only_sub": 0,
+    "neither": 17,
+    "steps_outside": 0.0,
+    "eps_any_outside": 0.0,
+    "eps_first_outside": 0.0
+  },
+  {
+    "model": "vote-greedy-seed_0",
+    "dataset": "vote",
+    "alg": "greedy",
+    "beta": 1.0,
+    "K": 40,
+    "n": 178,
+    "sr_global": 0.7528089887640449,
+    "agreement": 0.8370786516853933,
+    "trivially_hidden": 0.23595505617977527,
+    "mean_subgraph": 711.0393258426966,
+    "worst_decile_sr": [
+      18.0,
+      92.0,
+      20,
+      0.35
+    ],
+    "worst_decile_agreement": [
+      5.0,
+      7.0,
+      18,
+      0.6111111111111112
+    ],
+    "sr_full": 0.9044943820224719,
+    "both": 134,
+    "only_full": 27,
+    "only_sub": 0,
+    "neither": 17,
+    "steps_outside": 0.0,
+    "eps_any_outside": 0.0,
+    "eps_first_outside": 0.0
+  },
+  {
+    "model": "vote-greedy-seed_0",
+    "dataset": "vote",
+    "alg": "greedy",
+    "beta": 1.0,
+    "K": 5,
+    "n": 178,
+    "sr_global": 0.6404494382022472,
+    "agreement": 0.702247191011236,
+    "trivially_hidden": 0.4606741573033708,
+    "mean_subgraph": 507.1123595505618,
+    "worst_decile_sr": [
+      11.0,
+      18.0,
+      17,
+      0.23529411764705882
+    ],
+    "worst_decile_agreement": [
+      4.0,
+      5.0,
+      19,
+      0.47368421052631576
+    ],
+    "sr_full": 0.9044943820224719,
+    "both": 114,
+    "only_full": 47,
+    "only_sub": 0,
+    "neither": 17,
+    "steps_outside": 0.0,
+    "eps_any_outside": 0.0,
+    "eps_first_outside": 0.0
+  },
+  {
+    "model": "vote-louvain-seed_0",
+    "dataset": "amz",
+    "alg": "louvain",
+    "beta": 1.0,
+    "K": 20,
+    "n": 200,
+    "sr_global": 0.53,
+    "agreement": 0.535,
+    "trivially_hidden": 0.835,
+    "mean_subgraph": 32538.67,
+    "worst_decile_sr": [
+      15.0,
+      48.0,
+      21,
+      0.19047619047619047
+    ],
+    "worst_decile_agreement": [
+      15.0,
+      48.0,
+      21,
+      0.19047619047619047
+    ]
+  }
+]

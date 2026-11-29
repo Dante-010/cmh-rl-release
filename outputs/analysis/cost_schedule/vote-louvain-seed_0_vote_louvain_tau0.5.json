@@ -1,0 +1,72 @@
+{
+  "env": {
+    "dataset": "vote",
+    "alg": "louvain",
+    "tau": 0.5,
+    "model": "vote-louvain-seed_0",
+    "n_nodes": 200,
+    "seed": 42
+  },
+  "rows": [
+    {
+      "policy": "greedy",
+      "n_nodes": 200,
+      "agreement": 0.485,
+      "coverage_exact": 1.0,
+      "coverage_bisect": 1.0,
+      "he_exact": 0.3642,
+      "he_bisect": 0.3385,
+      "he_gap": -0.0257,
+      "mean_cost_error": 0.75,
+      "max_cost_error": 19,
+      "frac_overestimated": 0.29,
+      "frac_underestimated": 0.225,
+      "detections_exact": 2.92,
+      "detections_bisect": 2.77,
+      "seconds_exact": 4.5,
+      "seconds_bisect": 15.6,
+      "detection_saving": 1.05,
+      "speedup": 0.29
+    },
+    {
+      "policy": "random",
+      "n_nodes": 200,
+      "agreement": 0.395,
+      "coverage_exact": 0.93,
+      "coverage_bisect": 0.875,
+      "he_exact": 0.2351,
+      "he_bisect": 0.2467,
+      "he_gap": 0.0116,
+      "mean_cost_error": 0.453,
+      "max_cost_error": 27,
+      "frac_overestimated": 0.3,
+      "frac_underestimated": 0.2882,
+      "detections_exact": 5.68,
+      "detections_bisect": 3.27,
+      "seconds_exact": 5.6,
+      "seconds_bisect": 10.0,
+      "detection_saving": 1.74,
+      "speedup": 0.56
+    },
+    {
+      "policy": "trivial",
+      "n_nodes": 200,
+      "agreement": 0.665,
+      "coverage_exact": 0.93,
+      "coverage_bisect": 0.935,
+      "he_exact": 0.2758,
+      "he_bisect": 0.2874,
+      "he_gap": 0.0116,
+      "mean_cost_error": 0.112,
+      "max_cost_error": 34,
+      "frac_overestimated": 0.1508,
+      "frac_underestimated": 0.1397,
+      "detections_exact": 3.27,
+      "detections_bisect": 2.48,
+      "seconds_exact": 3.5,
+      "seconds_bisect": 4.1,
+      "detection_saving": 1.32,
+      "speedup": 0.85
+    }
+  ]
+}

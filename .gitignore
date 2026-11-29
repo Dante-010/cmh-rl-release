@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.pth
+outputs/training/runs/
+outputs/training/adhoc/
+outputs/evaluation/stats/

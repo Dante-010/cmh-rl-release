@@ -1,0 +1,11 @@
+graph: COND_MAT
+community_detection_algs:
+- GRE
+- LOUV
+- LEID
+- WALK
+- INF
+- SPIN
+- SCD
+- LOC
+- DGC

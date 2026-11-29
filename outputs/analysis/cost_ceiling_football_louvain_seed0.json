@@ -1,0 +1,209 @@
+{
+  "dataset": "football",
+  "alg": "louvain",
+  "tau": 0.5,
+  "seed": 0,
+  "model": "logs/gated_ppo/football/louvain/seed_0/best.pth",
+  "n_nodes": 23,
+  "max_cost": 3,
+  "add_sample": 60,
+  "beam": 4,
+  "detections": 12543,
+  "seconds": 4.2,
+  "mean_degree": 10.695652173913043,
+  "frac_degree_1": 0.0,
+  "he_ceiling_structural": 0.9055994729907774,
+  "he_ceiling_oracle": 0.37167325428194986,
+  "frac_hideable_in_1": 0.08695652173913043,
+  "frac_hideable_within_max": 0.13043478260869565,
+  "rows": [
+    {
+      "node": 5,
+      "degree": 12,
+      "intra_degree": 8,
+      "c_oracle": null,
+      "c_agent": 6,
+      "c_best": 6
+    },
+    {
+      "node": 12,
+      "degree": 10,
+      "intra_degree": 7,
+      "c_oracle": null,
+      "c_agent": 7,
+      "c_best": 7
+    },
+    {
+      "node": 17,
+      "degree": 11,
+      "intra_degree": 9,
+      "c_oracle": null,
+      "c_agent": 9,
+      "c_best": 9
+    },
+    {
+      "node": 27,
+      "degree": 11,
+      "intra_degree": 9,
+      "c_oracle": null,
+      "c_agent": 9,
+      "c_best": 9
+    },
+    {
+      "node": 32,
+      "degree": 11,
+      "intra_degree": 8,
+      "c_oracle": null,
+      "c_agent": 7,
+      "c_best": 7
+    },
+    {
+      "node": 33,
+      "degree": 10,
+      "intra_degree": 8,
+      "c_oracle": null,
+      "c_agent": 8,
+      "c_best": 8
+    },
+    {
+      "node": 36,
+      "degree": 8,
+      "intra_degree": 3,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 38,
+      "degree": 11,
+      "intra_degree": 8,
+      "c_oracle": null,
+      "c_agent": 7,
+      "c_best": 7
+    },
+    {
+      "node": 45,
+      "degree": 11,
+      "intra_degree": 8,
+      "c_oracle": 3,
+      "c_agent": 8,
+      "c_best": 3
+    },
+    {
+      "node": 49,
+      "degree": 11,
+      "intra_degree": 8,
+      "c_oracle": null,
+      "c_agent": 8,
+      "c_best": 8
+    },
+    {
+      "node": 51,
+      "degree": 11,
+      "intra_degree": 8,
+      "c_oracle": null,
+      "c_agent": 8,
+      "c_best": 8
+    },
+    {
+      "node": 53,
+      "degree": 12,
+      "intra_degree": 8,
+      "c_oracle": null,
+      "c_agent": 7,
+      "c_best": 7
+    },
+    {
+      "node": 61,
+      "degree": 11,
+      "intra_degree": 8,
+      "c_oracle": null,
+      "c_agent": 8,
+      "c_best": 8
+    },
+    {
+      "node": 62,
+      "degree": 11,
+      "intra_degree": 8,
+      "c_oracle": null,
+      "c_agent": 6,
+      "c_best": 6
+    },
+    {
+      "node": 64,
+      "degree": 11,
+      "intra_degree": 8,
+      "c_oracle": null,
+      "c_agent": 7,
+      "c_best": 7
+    },
+    {
+      "node": 65,
+      "degree": 11,
+      "intra_degree": 9,
+      "c_oracle": null,
+      "c_agent": 8,
+      "c_best": 8
+    },
+    {
+      "node": 68,
+      "degree": 11,
+      "intra_degree": 8,
+      "c_oracle": null,
+      "c_agent": 15,
+      "c_best": 15
+    },
+    {
+      "node": 74,
+      "degree": 11,
+      "intra_degree": 8,
+      "c_oracle": null,
+      "c_agent": 7,
+      "c_best": 7
+    },
+    {
+      "node": 79,
+      "degree": 11,
+      "intra_degree": 8,
+      "c_oracle": null,
+      "c_agent": 7,
+      "c_best": 7
+    },
+    {
+      "node": 97,
+      "degree": 8,
+      "intra_degree": 3,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 98,
+      "degree": 11,
+      "intra_degree": 8,
+      "c_oracle": null,
+      "c_agent": 6,
+      "c_best": 6
+    },
+    {
+      "node": 100,
+      "degree": 11,
+      "intra_degree": 8,
+      "c_oracle": null,
+      "c_agent": 8,
+      "c_best": 8
+    },
+    {
+      "node": 108,
+      "degree": 10,
+      "intra_degree": 8,
+      "c_oracle": null,
+      "c_agent": 8,
+      "c_best": 8
+    }
+  ],
+  "he_agent": 0.3464756258234519,
+  "mean_cost_agent": 7.260869565217392,
+  "frac_agent_optimal": 0.3333333333333333,
+  "mean_excess_edits": 2.0
+}

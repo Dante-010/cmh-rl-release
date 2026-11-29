@@ -1,0 +1,802 @@
+{
+  "vote/greedy [No per-step detector]": {
+    "Oracle (detector every step)": {
+      "he": 0.4105749806642664,
+      "he_k": 0.37266175713898886,
+      "coverage": 0.7875,
+      "k_hid": 0.884727887256267,
+      "mean_cost": 1.9206349206349207,
+      "retention_pct": 100.0
+    },
+    "HazardStopNet (Struct-only)": {
+      "he": 0.2703456144081144,
+      "he_k": 0.23701543764043764,
+      "coverage": 0.65,
+      "k_hid": 0.8771367521367522,
+      "mean_cost": 2.8076923076923075,
+      "retention_pct": 65.84561338119632
+    },
+    "HazardStopNet (GNN+Struct)": {
+      "he": 0.2726227323102323,
+      "he_k": 0.23857125523792191,
+      "coverage": 0.625,
+      "k_hid": 0.8714444444444445,
+      "mean_cost": 2.5,
+      "retention_pct": 66.40023020135273
+    },
+    "Heuristic: degcap:0.5": {
+      "he": 0.24461132836132835,
+      "he_k": 0.2168008708449885,
+      "coverage": 0.6,
+      "k_hid": 0.8713235294117648,
+      "mean_cost": 2.875,
+      "retention_pct": 59.57774825089765
+    },
+    "Heuristic: Critic V(s)": {
+      "he": 0.21224293233221805,
+      "he_k": 0.1779572184232272,
+      "coverage": 0.65,
+      "k_hid": 0.8702035537561854,
+      "mean_cost": 4.173076923076923,
+      "retention_pct": 51.69407351340106
+    },
+    "Heuristic: fixed:1": {
+      "he": 0.22558230129658702,
+      "he_k": 0.1914883072174739,
+      "coverage": 0.4875,
+      "k_hid": 0.8351851851851853,
+      "mean_cost": 1.0,
+      "retention_pct": 54.943021840156696
+    }
+  },
+  "vote/greedy [TRUE ZERO-DETECTOR t=0..T]": {
+    "Oracle (detector every step)": {
+      "he": 0.28346786886965464,
+      "he_k": 0.2278734756398447,
+      "coverage": 0.525,
+      "k_hid": 0.659297052154195,
+      "mean_cost": 2.857142857142857,
+      "retention_pct": 100.0
+    },
+    "HazardStopNet (Struct-only)": {
+      "he": 0.18271429624108199,
+      "he_k": 0.13929313331991905,
+      "coverage": 0.4,
+      "k_hid": 0.6599950396825397,
+      "mean_cost": 4.75,
+      "retention_pct": 64.45679257041242
+    },
+    "HazardStopNet (GNN+Struct)": {
+      "he": 0.19724587693337695,
+      "he_k": 0.1575017890955391,
+      "coverage": 0.375,
+      "k_hid": 0.6412962962962963,
+      "mean_cost": 3.2,
+      "retention_pct": 69.58315160018202
+    },
+    "Heuristic: degcap:0.5": {
+      "he": 0.16932221271506984,
+      "he_k": 0.12407358840394556,
+      "coverage": 0.3875,
+      "k_hid": 0.6216077828981056,
+      "mean_cost": 4.67741935483871,
+      "retention_pct": 59.73241813622561
+    },
+    "Heuristic: Critic V(s)": {
+      "he": 0.10618869391190819,
+      "he_k": 0.0675296480966124,
+      "coverage": 0.375,
+      "k_hid": 0.5662698412698413,
+      "mean_cost": 7.566666666666666,
+      "retention_pct": 37.46057510339428
+    },
+    "Heuristic: fixed:1": {
+      "he": 0.14742346938775513,
+      "he_k": 0.11374291383219956,
+      "coverage": 0.275,
+      "k_hid": 0.5707070707070708,
+      "mean_cost": 1.0,
+      "retention_pct": 52.00711811734261
+    }
+  },
+  "vote/walktrap [No per-step detector]": {
+    "Oracle (detector every step)": {
+      "he": 0.36584482426822656,
+      "he_k": 0.35018593950219895,
+      "coverage": 0.8125,
+      "k_hid": 0.9315395715395716,
+      "mean_cost": 3.953846153846154,
+      "retention_pct": 99.99999999999999
+    },
+    "HazardStopNet (Struct-only)": {
+      "he": 0.2547631285131285,
+      "he_k": 0.24074810583739156,
+      "coverage": 0.6125,
+      "k_hid": 0.9210398445092323,
+      "mean_cost": 2.4081632653061225,
+      "retention_pct": 69.63693665004365
+    },
+    "HazardStopNet (GNN+Struct)": {
+      "he": 0.24108908015158015,
+      "he_k": 0.2292140801515802,
+      "coverage": 0.5125,
+      "k_hid": 0.9126016260162603,
+      "mean_cost": 1.3414634146341464,
+      "retention_pct": 65.89927317785991
+    },
+    "Heuristic: degcap:0.5": {
+      "he": 0.23654741858689227,
+      "he_k": 0.22237083128530494,
+      "coverage": 0.575,
+      "k_hid": 0.9086438923395446,
+      "mean_cost": 2.717391304347826,
+      "retention_pct": 64.657855707004
+    },
+    "Heuristic: Critic V(s)": {
+      "he": 0.18277941739407905,
+      "he_k": 0.16943113868865747,
+      "coverage": 0.725,
+      "k_hid": 0.9229486988107678,
+      "mean_cost": 5.810344827586207,
+      "retention_pct": 49.96091382724349
+    },
+    "Heuristic: fixed:1": {
+      "he": 0.2182484716859717,
+      "he_k": 0.2063734716859717,
+      "coverage": 0.4625,
+      "k_hid": 0.9031531531531533,
+      "mean_cost": 1.0,
+      "retention_pct": 59.65602277482499
+    }
+  },
+  "vote/walktrap [TRUE ZERO-DETECTOR t=0..T]": {
+    "Oracle (detector every step)": {
+      "he": 0.19081106727488306,
+      "he_k": 0.1505199472429542,
+      "coverage": 0.45,
+      "k_hid": 0.6724128540305011,
+      "mean_cost": 4.277777777777778,
+      "retention_pct": 99.99999999999999
+    },
+    "HazardStopNet (Struct-only)": {
+      "he": 0.11286172161172162,
+      "he_k": 0.08619734432234433,
+      "coverage": 0.2625,
+      "k_hid": 0.5838624338624339,
+      "mean_cost": 1.8095238095238095,
+      "retention_pct": 59.148414829173745
+    },
+    "HazardStopNet (GNN+Struct)": {
+      "he": 0.10210081792318634,
+      "he_k": 0.08354179014540856,
+      "coverage": 0.2375,
+      "k_hid": 0.5745614035087719,
+      "mean_cost": 2.473684210526316,
+      "retention_pct": 53.508855320273206
+    },
+    "Heuristic: degcap:0.5": {
+      "he": 0.1183974358974359,
+      "he_k": 0.08436698717948718,
+      "coverage": 0.275,
+      "k_hid": 0.545959595959596,
+      "mean_cost": 1.8181818181818181,
+      "retention_pct": 62.049564309009476
+    },
+    "Heuristic: Critic V(s)": {
+      "he": 0.10993782057926796,
+      "he_k": 0.08651302152211596,
+      "coverage": 0.3625,
+      "k_hid": 0.6680527383367141,
+      "mean_cost": 6.931034482758621,
+      "retention_pct": 57.61606082360577
+    },
+    "Heuristic: fixed:1": {
+      "he": 0.11520833333333336,
+      "he_k": 0.08866319444444445,
+      "coverage": 0.2375,
+      "k_hid": 0.5570175438596492,
+      "mean_cost": 1.0,
+      "retention_pct": 60.37822385185019
+    }
+  },
+  "vote/infomap [No per-step detector]": {
+    "Oracle (detector every step)": {
+      "he": 0.4736310755565924,
+      "he_k": 0.4236574647497175,
+      "coverage": 0.9,
+      "k_hid": 0.8704138507917578,
+      "mean_cost": 2.8333333333333335,
+      "retention_pct": 100.0
+    },
+    "HazardStopNet (Struct-only)": {
+      "he": 0.3329558980299112,
+      "he_k": 0.27802923843219896,
+      "coverage": 0.7625,
+      "k_hid": 0.8420134510298446,
+      "mean_cost": 3.19672131147541,
+      "retention_pct": 70.29857524416757
+    },
+    "HazardStopNet (GNN+Struct)": {
+      "he": 0.32578307748538016,
+      "he_k": 0.2858662581935608,
+      "coverage": 0.65,
+      "k_hid": 0.8585798816568049,
+      "mean_cost": 1.6153846153846154,
+      "retention_pct": 68.78414324958152
+    },
+    "Heuristic: degcap:0.5": {
+      "he": 0.33373657202604573,
+      "he_k": 0.27672303060460957,
+      "coverage": 0.75,
+      "k_hid": 0.8247338772338771,
+      "mean_cost": 3.183333333333333,
+      "retention_pct": 70.46340268823194
+    },
+    "Heuristic: Critic V(s)": {
+      "he": 0.2611216767971937,
+      "he_k": 0.22178940403499986,
+      "coverage": 0.825,
+      "k_hid": 0.875322915280632,
+      "mean_cost": 5.893939393939394,
+      "retention_pct": 55.13187167677584
+    },
+    "Heuristic: fixed:1": {
+      "he": 0.29437434732664997,
+      "he_k": 0.2556937917710944,
+      "coverage": 0.5625,
+      "k_hid": 0.84,
+      "mean_cost": 1.0,
+      "retention_pct": 62.15266744917718
+    }
+  },
+  "vote/infomap [TRUE ZERO-DETECTOR t=0..T]": {
+    "Oracle (detector every step)": {
+      "he": 0.3495656247124762,
+      "he_k": 0.28743974191471844,
+      "coverage": 0.675,
+      "k_hid": 0.7353711617600506,
+      "mean_cost": 3.7777777777777777,
+      "retention_pct": 100.0
+    },
+    "HazardStopNet (Struct-only)": {
+      "he": 0.18857681170181168,
+      "he_k": 0.14344936969936972,
+      "coverage": 0.45,
+      "k_hid": 0.6823005698005699,
+      "mean_cost": 3.4166666666666665,
+      "retention_pct": 53.946039990894235
+    },
+    "HazardStopNet (GNN+Struct)": {
+      "he": 0.21071058352308353,
+      "he_k": 0.16969123828498828,
+      "coverage": 0.45,
+      "k_hid": 0.6773148148148148,
+      "mean_cost": 2.4722222222222223,
+      "retention_pct": 60.27783300958057
+    },
+    "Heuristic: degcap:0.5": {
+      "he": 0.19746847121847122,
+      "he_k": 0.15396362536987537,
+      "coverage": 0.475,
+      "k_hid": 0.6913461538461538,
+      "mean_cost": 3.763157894736842,
+      "retention_pct": 56.48967096833176
+    },
+    "Heuristic: Critic V(s)": {
+      "he": 0.15640511898853066,
+      "he_k": 0.11391690420015137,
+      "coverage": 0.6,
+      "k_hid": 0.6956953347578348,
+      "mean_cost": 8.666666666666666,
+      "retention_pct": 44.74270578440788
+    },
+    "Heuristic: fixed:1": {
+      "he": 0.192703373015873,
+      "he_k": 0.15218501984126986,
+      "coverage": 0.375,
+      "k_hid": 0.66,
+      "mean_cost": 1.0,
+      "retention_pct": 55.12652257337228
+    }
+  },
+  "vote/label_propagation [No per-step detector]": {
+    "Oracle (detector every step)": {
+      "he": 0.3254032249015802,
+      "he_k": 0.31589916729767736,
+      "coverage": 0.6125,
+      "k_hid": 0.9649649333417577,
+      "mean_cost": 4.0,
+      "retention_pct": 100.0
+    },
+    "HazardStopNet (Struct-only)": {
+      "he": 0.14128472222222221,
+      "he_k": 0.13815972222222223,
+      "coverage": 0.3375,
+      "k_hid": 0.9814814814814815,
+      "mean_cost": 2.925925925925926,
+      "retention_pct": 43.41835341827189
+    },
+    "HazardStopNet (GNN+Struct)": {
+      "he": 0.1084077380952381,
+      "he_k": 0.1052827380952381,
+      "coverage": 0.25,
+      "k_hid": 0.975,
+      "mean_cost": 1.6,
+      "retention_pct": 33.314893584114465
+    },
+    "Heuristic: degcap:0.5": {
+      "he": 0.1376453021847759,
+      "he_k": 0.13331234422681792,
+      "coverage": 0.325,
+      "k_hid": 0.9734188034188034,
+      "mean_cost": 3.6923076923076925,
+      "retention_pct": 42.29991950030839
+    },
+    "Heuristic: Critic V(s)": {
+      "he": 0.09331798786568524,
+      "he_k": 0.0899774655999985,
+      "coverage": 0.4125,
+      "k_hid": 0.9729385964912282,
+      "mean_cost": 8.424242424242424,
+      "retention_pct": 28.677646908357996
+    },
+    "Heuristic: fixed:1": {
+      "he": 0.1589856150793651,
+      "he_k": 0.15586061507936508,
+      "coverage": 0.2875,
+      "k_hid": 0.9782608695652174,
+      "mean_cost": 1.0,
+      "retention_pct": 48.85803302270624
+    }
+  },
+  "vote/label_propagation [TRUE ZERO-DETECTOR t=0..T]": {
+    "Oracle (detector every step)": {
+      "he": 0.2344605414753441,
+      "he_k": 0.20024190894989907,
+      "coverage": 0.4625,
+      "k_hid": 0.7200521673818887,
+      "mean_cost": 3.324324324324324,
+      "retention_pct": 100.0
+    },
+    "HazardStopNet (Struct-only)": {
+      "he": 0.07674263784461152,
+      "he_k": 0.06569119972550423,
+      "coverage": 0.225,
+      "k_hid": 0.6387589343729695,
+      "mean_cost": 2.6666666666666665,
+      "retention_pct": 32.731579208044174
+    },
+    "HazardStopNet (GNN+Struct)": {
+      "he": 0.08180555555555555,
+      "he_k": 0.06996314571150097,
+      "coverage": 0.2375,
+      "k_hid": 0.6048476454293629,
+      "mean_cost": 2.473684210526316,
+      "retention_pct": 34.89096930374455
+    },
+    "Heuristic: degcap:0.5": {
+      "he": 0.07955513784461152,
+      "he_k": 0.06484879609738634,
+      "coverage": 0.2375,
+      "k_hid": 0.6163764674845007,
+      "mean_cost": 2.8947368421052633,
+      "retention_pct": 33.931141395481916
+    },
+    "Heuristic: Critic V(s)": {
+      "he": 0.05672241908261645,
+      "he_k": 0.050792797782341956,
+      "coverage": 0.2625,
+      "k_hid": 0.6481575963718821,
+      "mean_cost": 6.571428571428571,
+      "retention_pct": 24.192735684090106
+    },
+    "Heuristic: fixed:1": {
+      "he": 0.12991944599674862,
+      "he_k": 0.12182827001612247,
+      "coverage": 0.25,
+      "k_hid": 0.7111607142857143,
+      "mean_cost": 1.0,
+      "retention_pct": 55.4120728286431
+    }
+  },
+  "polb/greedy [No per-step detector]": {
+    "Oracle (detector every step)": {
+      "he": 0.5844781577980337,
+      "he_k": 0.523253162186636,
+      "coverage": 0.9714285714285714,
+      "k_hid": 0.8587829117402609,
+      "mean_cost": 3.0098039215686274,
+      "retention_pct": 100.0
+    },
+    "HazardStopNet (Struct-only)": {
+      "he": 0.3485471355191852,
+      "he_k": 0.308521732215159,
+      "coverage": 0.6571428571428571,
+      "k_hid": 0.8921852324195814,
+      "mean_cost": 4.173913043478261,
+      "retention_pct": 59.63390263073366
+    },
+    "HazardStopNet (GNN+Struct)": {
+      "he": 0.058412698412698416,
+      "he_k": 0.05206349206349206,
+      "coverage": 0.0761904761904762,
+      "k_hid": 0.875,
+      "mean_cost": 1.125,
+      "retention_pct": 9.993991671607157
+    },
+    "Heuristic: degcap:0.5": {
+      "he": 0.4116335047515171,
+      "he_k": 0.36172145098965014,
+      "coverage": 0.7619047619047619,
+      "k_hid": 0.8796461109134543,
+      "mean_cost": 4.1875,
+      "retention_pct": 70.42752569271494
+    },
+    "Heuristic: Critic V(s)": {
+      "he": 0.3057043895832716,
+      "he_k": 0.2786366490769842,
+      "coverage": 0.7238095238095238,
+      "k_hid": 0.8165966768308941,
+      "mean_cost": 6.2105263157894735,
+      "retention_pct": 52.30381760286544
+    },
+    "Heuristic: fixed:1": {
+      "he": 0.050079365079365085,
+      "he_k": 0.04373015873015873,
+      "coverage": 0.06666666666666667,
+      "k_hid": 0.8571428571428571,
+      "mean_cost": 1.0,
+      "retention_pct": 8.568218403239287
+    }
+  },
+  "polb/greedy [TRUE ZERO-DETECTOR t=0..T]": {
+    "Oracle (detector every step)": {
+      "he": 0.5567685658027274,
+      "he_k": 0.5201413183074852,
+      "coverage": 0.9238095238095239,
+      "k_hid": 0.9112943664205297,
+      "mean_cost": 3.020618556701031,
+      "retention_pct": 100.0
+    },
+    "HazardStopNet (Struct-only)": {
+      "he": 0.34632456972519077,
+      "he_k": 0.30276759983863477,
+      "coverage": 0.6666666666666666,
+      "k_hid": 0.8700075430699288,
+      "mean_cost": 3.9714285714285715,
+      "retention_pct": 62.20260822840697
+    },
+    "HazardStopNet (GNN+Struct)": {
+      "he": 0.05933862433862434,
+      "he_k": 0.05517195767195768,
+      "coverage": 0.0761904761904762,
+      "k_hid": 0.9270833333333334,
+      "mean_cost": 1.0,
+      "retention_pct": 10.657682201054618
+    },
+    "Heuristic: degcap:0.5": {
+      "he": 0.38047006501664893,
+      "he_k": 0.3440493931642136,
+      "coverage": 0.7047619047619048,
+      "k_hid": 0.899704589790907,
+      "mean_cost": 4.0675675675675675,
+      "retention_pct": 68.335406915098
+    },
+    "Heuristic: Critic V(s)": {
+      "he": 0.17090679759623856,
+      "he_k": 0.13394151969008544,
+      "coverage": 0.7714285714285715,
+      "k_hid": 0.7120231369113628,
+      "mean_cost": 6.691358024691358,
+      "retention_pct": 30.696200916054188
+    },
+    "Heuristic: fixed:1": {
+      "he": 0.05933862433862434,
+      "he_k": 0.05517195767195768,
+      "coverage": 0.0761904761904762,
+      "k_hid": 0.9270833333333334,
+      "mean_cost": 1.0,
+      "retention_pct": 10.657682201054618
+    }
+  },
+  "polb/walktrap [No per-step detector]": {
+    "Oracle (detector every step)": {
+      "he": 0.40897981797360683,
+      "he_k": 0.3341145339596524,
+      "coverage": 0.9619047619047619,
+      "k_hid": 0.8006321791997643,
+      "mean_cost": 5.079207920792079,
+      "retention_pct": 100.0
+    },
+    "HazardStopNet (Struct-only)": {
+      "he": 0.20712456855314,
+      "he_k": 0.16609125794840082,
+      "coverage": 0.4095238095238095,
+      "k_hid": 0.8226744186046512,
+      "mean_cost": 2.9302325581395348,
+      "retention_pct": 50.64420283117897
+    },
+    "HazardStopNet (GNN+Struct)": {
+      "he": 0.049069264069264075,
+      "he_k": 0.035606232391946685,
+      "coverage": 0.06666666666666667,
+      "k_hid": 0.7414965986394558,
+      "mean_cost": 1.2857142857142858,
+      "retention_pct": 11.997967115441066
+    },
+    "Heuristic: degcap:0.5": {
+      "he": 0.1893555122126551,
+      "he_k": 0.1452249866535581,
+      "coverage": 0.3523809523809524,
+      "k_hid": 0.7676244926244927,
+      "mean_cost": 3.27027027027027,
+      "retention_pct": 46.29947588877723
+    },
+    "Heuristic: Critic V(s)": {
+      "he": 0.18504768914085684,
+      "he_k": 0.13805480609513052,
+      "coverage": 0.6,
+      "k_hid": 0.6806617211482637,
+      "mean_cost": 7.841269841269841,
+      "retention_pct": 45.24616643865755
+    },
+    "Heuristic: fixed:1": {
+      "he": 0.04214285714285715,
+      "he_k": 0.02966931216931217,
+      "coverage": 0.05714285714285714,
+      "k_hid": 0.7222222222222223,
+      "mean_cost": 1.0,
+      "retention_pct": 10.304385519966369
+    }
+  },
+  "polb/infomap [No per-step detector]": {
+    "Oracle (detector every step)": {
+      "he": 0.40411021839903827,
+      "he_k": 0.3184834817836004,
+      "coverage": 0.9523809523809523,
+      "k_hid": 0.7756145768766612,
+      "mean_cost": 5.02,
+      "retention_pct": 100.0
+    },
+    "HazardStopNet (Struct-only)": {
+      "he": 0.18632215667929952,
+      "he_k": 0.1434976064185248,
+      "coverage": 0.3523809523809524,
+      "k_hid": 0.7987129987129987,
+      "mean_cost": 2.945945945945946,
+      "retention_pct": 46.106766965074826
+    },
+    "HazardStopNet (GNN+Struct)": {
+      "he": 0.042380952380952394,
+      "he_k": 0.02970899470899471,
+      "coverage": 0.05714285714285714,
+      "k_hid": 0.6944444444444445,
+      "mean_cost": 1.0,
+      "retention_pct": 10.487473578087886
+    },
+    "Heuristic: degcap:0.5": {
+      "he": 0.2059788888360317,
+      "he_k": 0.15975999812734507,
+      "coverage": 0.38095238095238093,
+      "k_hid": 0.7789682539682541,
+      "mean_cost": 3.625,
+      "retention_pct": 50.97096768600838
+    },
+    "Heuristic: Critic V(s)": {
+      "he": 0.20656868137613482,
+      "he_k": 0.14914803796059875,
+      "coverage": 0.6952380952380952,
+      "k_hid": 0.6675535547341244,
+      "mean_cost": 7.63013698630137,
+      "retention_pct": 51.11691612117533
+    },
+    "Heuristic: fixed:1": {
+      "he": 0.042380952380952394,
+      "he_k": 0.02970899470899471,
+      "coverage": 0.05714285714285714,
+      "k_hid": 0.6944444444444445,
+      "mean_cost": 1.0,
+      "retention_pct": 10.487473578087886
+    }
+  },
+  "football/greedy [No per-step detector]": {
+    "Oracle (detector every step)": {
+      "he": 0.6865446986875559,
+      "he_k": 0.5905594264641884,
+      "coverage": 0.9809523809523809,
+      "k_hid": 0.7805362921867777,
+      "mean_cost": 3.174757281553398,
+      "retention_pct": 100.0
+    },
+    "HazardStopNet (Struct-only)": {
+      "he": 0.39074452003023424,
+      "he_k": 0.34141076295838196,
+      "coverage": 0.6190476190476191,
+      "k_hid": 0.8841325341325341,
+      "mean_cost": 3.9846153846153847,
+      "retention_pct": 56.91465111844972
+    },
+    "HazardStopNet (GNN+Struct)": {
+      "he": 0.08392668178382467,
+      "he_k": 0.04330749673606817,
+      "coverage": 0.8571428571428571,
+      "k_hid": 0.5506914381914383,
+      "mean_cost": 9.622222222222222,
+      "retention_pct": 12.224503654935281
+    },
+    "Heuristic: degcap:0.5": {
+      "he": 0.3870198584484299,
+      "he_k": 0.3058482214434595,
+      "coverage": 0.7333333333333333,
+      "k_hid": 0.7902639568223984,
+      "mean_cost": 5.0519480519480515,
+      "retention_pct": 56.37212830982201
+    },
+    "Heuristic: Critic V(s)": {
+      "he": 0.32048409262694977,
+      "he_k": 0.2568051833528024,
+      "coverage": 0.7428571428571429,
+      "k_hid": 0.7361966736966737,
+      "mean_cost": 6.102564102564102,
+      "retention_pct": 46.68073225816298
+    },
+    "Heuristic: fixed:1": {
+      "he": 0.28426475640761356,
+      "he_k": 0.26548918894156986,
+      "coverage": 0.3142857142857143,
+      "k_hid": 0.9326719576719578,
+      "mean_cost": 1.0,
+      "retention_pct": 41.405134574781925
+    }
+  },
+  "football/greedy [TRUE ZERO-DETECTOR t=0..T]": {
+    "Oracle (detector every step)": {
+      "he": 0.5595358345358346,
+      "he_k": 0.473545523259809,
+      "coverage": 0.9238095238095239,
+      "k_hid": 0.7599645200160666,
+      "mean_cost": 4.195876288659794,
+      "retention_pct": 100.0
+    },
+    "HazardStopNet (Struct-only)": {
+      "he": 0.3270803270803271,
+      "he_k": 0.2845226413797842,
+      "coverage": 0.5333333333333333,
+      "k_hid": 0.8816184807256237,
+      "mean_cost": 4.178571428571429,
+      "retention_pct": 58.455653220433696
+    },
+    "HazardStopNet (GNN+Struct)": {
+      "he": 0.07536075036075036,
+      "he_k": 0.03824675324675325,
+      "coverage": 0.7904761904761904,
+      "k_hid": 0.5229858829256421,
+      "mean_cost": 9.686746987951807,
+      "retention_pct": 13.46844039457566
+    },
+    "Heuristic: degcap:0.5": {
+      "he": 0.31197691197691196,
+      "he_k": 0.2625833161547447,
+      "coverage": 0.5904761904761905,
+      "k_hid": 0.8407130056323605,
+      "mean_cost": 5.048387096774194,
+      "retention_pct": 55.756377468784244
+    },
+    "Heuristic: Critic V(s)": {
+      "he": 0.12916786916786918,
+      "he_k": 0.0818044389472961,
+      "coverage": 0.7523809523809524,
+      "k_hid": 0.5548459276307377,
+      "mean_cost": 8.886075949367088,
+      "retention_pct": 23.084825170316567
+    },
+    "Heuristic: fixed:1": {
+      "he": 0.1465848965848966,
+      "he_k": 0.13731653267367552,
+      "coverage": 0.1619047619047619,
+      "k_hid": 0.9365312791783381,
+      "mean_cost": 1.0,
+      "retention_pct": 26.19758870430466
+    }
+  },
+  "football/walktrap [No per-step detector]": {
+    "Oracle (detector every step)": {
+      "he": 0.25168728097299525,
+      "he_k": 0.16456675599532744,
+      "coverage": 0.780952380952381,
+      "k_hid": 0.6973383662408053,
+      "mean_cost": 7.2560975609756095,
+      "retention_pct": 100.0
+    },
+    "HazardStopNet (Struct-only)": {
+      "he": 0.05667525596097025,
+      "he_k": 0.02823060537346252,
+      "coverage": 0.08571428571428572,
+      "k_hid": 0.5,
+      "mean_cost": 3.2222222222222223,
+      "retention_pct": 22.51812477049693
+    },
+    "HazardStopNet (GNN+Struct)": {
+      "he": 0.07346492132206418,
+      "he_k": 0.03837418974323737,
+      "coverage": 0.7428571428571429,
+      "k_hid": 0.5648911273911273,
+      "mean_cost": 9.564102564102564,
+      "retention_pct": 29.188968563710056
+    },
+    "Heuristic: degcap:0.5": {
+      "he": 0.07966055108912251,
+      "he_k": 0.03320397856112142,
+      "coverage": 0.1523809523809524,
+      "k_hid": 0.4171875,
+      "mean_cost": 4.75,
+      "retention_pct": 31.650606570647355
+    },
+    "Heuristic: Critic V(s)": {
+      "he": 0.07960935889507317,
+      "he_k": 0.035317374424517295,
+      "coverage": 0.4666666666666667,
+      "k_hid": 0.5973841917719469,
+      "mean_cost": 8.938775510204081,
+      "retention_pct": 31.630266967528982
+    },
+    "Heuristic: fixed:1": {
+      "he": 0.008333333333333333,
+      "he_k": 0.004166666666666667,
+      "coverage": 0.009523809523809525,
+      "k_hid": 0.5,
+      "mean_cost": 1.0,
+      "retention_pct": 3.3109870713838165
+    }
+  },
+  "football/infomap [No per-step detector]": {
+    "Oracle (detector every step)": {
+      "he": 0.15422936851508282,
+      "he_k": 0.07034941249226964,
+      "coverage": 0.4,
+      "k_hid": 0.4345804988662132,
+      "mean_cost": 6.380952380952381,
+      "retention_pct": 100.0
+    },
+    "HazardStopNet (Struct-only)": {
+      "he": 0.04630488559059988,
+      "he_k": 0.016995155638012783,
+      "coverage": 0.06666666666666667,
+      "k_hid": 0.3666666666666667,
+      "mean_cost": 2.857142857142857,
+      "retention_pct": 30.02339051013589
+    },
+    "HazardStopNet (GNN+Struct)": {
+      "he": 0.03981412767127053,
+      "he_k": 0.007294372294372295,
+      "coverage": 0.4,
+      "k_hid": 0.19472789115646258,
+      "mean_cost": 9.166666666666666,
+      "retention_pct": 25.81488081978169
+    },
+    "Heuristic: degcap:0.5": {
+      "he": 0.05541812684669827,
+      "he_k": 0.009881467738610596,
+      "coverage": 0.10476190476190476,
+      "k_hid": 0.17727272727272728,
+      "mean_cost": 4.363636363636363,
+      "retention_pct": 35.932278903987516
+    },
+    "Heuristic: Critic V(s)": {
+      "he": 0.07229334157905586,
+      "he_k": 0.030403215831787258,
+      "coverage": 0.2571428571428571,
+      "k_hid": 0.3621840094062317,
+      "mean_cost": 7.555555555555555,
+      "retention_pct": 46.873914012029395
+    },
+    "Heuristic: fixed:1": {
+      "he": 0.03380952380952381,
+      "he_k": 0.0247936507936508,
+      "coverage": 0.0380952380952381,
+      "k_hid": 0.7333333333333334,
+      "mean_cost": 1.0,
+      "retention_pct": 21.921586099353974
+    }
+  }
+}

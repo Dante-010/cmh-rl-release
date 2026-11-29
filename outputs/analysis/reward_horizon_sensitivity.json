@@ -1,0 +1,217 @@
+{
+  "reward_runs": [
+    {
+      "dataset": "polblogs",
+      "alg": "greedy",
+      "seed": 70,
+      "reward": "fixed",
+      "cap": 800,
+      "episodes": 1200,
+      "he": 0.3538877252915846,
+      "coverage": 0.7,
+      "mean_cost": 14.857142857142858,
+      "best_episode": 512,
+      "wallclock_s": 2833.5744462013245,
+      "path": "archives/fixed_reward_20260831/logs/gated_ppo/polblogs/greedy/seed_70_sens-reward-fixed-cap800-ep1200-tau0.5/training_results.json"
+    },
+    {
+      "dataset": "polblogs",
+      "alg": "greedy",
+      "seed": 70,
+      "reward": "normalized",
+      "cap": 800,
+      "episodes": 1200,
+      "he": 0.5644137547988273,
+      "coverage": 1.0,
+      "mean_cost": 17.1625,
+      "best_episode": 1200,
+      "wallclock_s": 2571.525185585022,
+      "path": "archives/fixed_reward_20260831/logs/gated_ppo/polblogs/greedy/seed_70_sens-reward-normalized-cap800-ep1200-tau0.5/training_results.json"
+    },
+    {
+      "dataset": "polblogs",
+      "alg": "greedy",
+      "seed": 71,
+      "reward": "fixed",
+      "cap": 800,
+      "episodes": 1200,
+      "he": 0.38163973035514254,
+      "coverage": 0.8625,
+      "mean_cost": 11.420289855072463,
+      "best_episode": 1024,
+      "wallclock_s": 2785.502371072769,
+      "path": "archives/fixed_reward_20260831/logs/gated_ppo/polblogs/greedy/seed_71_sens-reward-fixed-cap800-ep1200-tau0.5/training_results.json"
+    },
+    {
+      "dataset": "polblogs",
+      "alg": "greedy",
+      "seed": 71,
+      "reward": "normalized",
+      "cap": 800,
+      "episodes": 1200,
+      "he": 0.5406929275251547,
+      "coverage": 1.0,
+      "mean_cost": 10.5625,
+      "best_episode": 1200,
+      "wallclock_s": 2434.5447158813477,
+      "path": "archives/fixed_reward_20260831/logs/gated_ppo/polblogs/greedy/seed_71_sens-reward-normalized-cap800-ep1200-tau0.5/training_results.json"
+    }
+  ],
+  "reward_pairs": [
+    {
+      "dataset": "polblogs",
+      "alg": "greedy",
+      "cap": 800,
+      "episodes": 1200,
+      "seed": 70,
+      "fixed": {
+        "dataset": "polblogs",
+        "alg": "greedy",
+        "seed": 70,
+        "reward": "fixed",
+        "cap": 800,
+        "episodes": 1200,
+        "he": 0.3538877252915846,
+        "coverage": 0.7,
+        "mean_cost": 14.857142857142858,
+        "best_episode": 512,
+        "wallclock_s": 2833.5744462013245,
+        "path": "archives/fixed_reward_20260831/logs/gated_ppo/polblogs/greedy/seed_70_sens-reward-fixed-cap800-ep1200-tau0.5/training_results.json"
+      },
+      "normalized": {
+        "dataset": "polblogs",
+        "alg": "greedy",
+        "seed": 70,
+        "reward": "normalized",
+        "cap": 800,
+        "episodes": 1200,
+        "he": 0.5644137547988273,
+        "coverage": 1.0,
+        "mean_cost": 17.1625,
+        "best_episode": 1200,
+        "wallclock_s": 2571.525185585022,
+        "path": "archives/fixed_reward_20260831/logs/gated_ppo/polblogs/greedy/seed_70_sens-reward-normalized-cap800-ep1200-tau0.5/training_results.json"
+      },
+      "delta_he": 0.2105260295072427,
+      "delta_coverage": 0.30000000000000004,
+      "delta_mean_cost": 2.3053571428571438
+    },
+    {
+      "dataset": "polblogs",
+      "alg": "greedy",
+      "cap": 800,
+      "episodes": 1200,
+      "seed": 71,
+      "fixed": {
+        "dataset": "polblogs",
+        "alg": "greedy",
+        "seed": 71,
+        "reward": "fixed",
+        "cap": 800,
+        "episodes": 1200,
+        "he": 0.38163973035514254,
+        "coverage": 0.8625,
+        "mean_cost": 11.420289855072463,
+        "best_episode": 1024,
+        "wallclock_s": 2785.502371072769,
+        "path": "archives/fixed_reward_20260831/logs/gated_ppo/polblogs/greedy/seed_71_sens-reward-fixed-cap800-ep1200-tau0.5/training_results.json"
+      },
+      "normalized": {
+        "dataset": "polblogs",
+        "alg": "greedy",
+        "seed": 71,
+        "reward": "normalized",
+        "cap": 800,
+        "episodes": 1200,
+        "he": 0.5406929275251547,
+        "coverage": 1.0,
+        "mean_cost": 10.5625,
+        "best_episode": 1200,
+        "wallclock_s": 2434.5447158813477,
+        "path": "archives/fixed_reward_20260831/logs/gated_ppo/polblogs/greedy/seed_71_sens-reward-normalized-cap800-ep1200-tau0.5/training_results.json"
+      },
+      "delta_he": 0.1590531971700122,
+      "delta_coverage": 0.13749999999999996,
+      "delta_mean_cost": -0.857789855072463
+    }
+  ],
+  "reward_screen": "VERY RELEVANT screening effect",
+  "cap_runs": [
+    {
+      "path": "test/sensitivity/horizon_cap/vote-greedy-seed_0/polblogs/greedy/caps200-800_degree201_n9_exact.json",
+      "config": {
+        "model": "logs/gated_ppo/vote/greedy/seed_0/best.pth",
+        "model_id": "vote-greedy-seed_0",
+        "dataset": "polblogs",
+        "alg": "greedy",
+        "tau": 0.5,
+        "caps": [
+          200,
+          800
+        ],
+        "min_degree": 201,
+        "max_nodes": 20,
+        "selection": "top",
+        "schedule": "exact",
+        "seed": 42,
+        "graph_nodes": 1222,
+        "eligible_nodes": 1222,
+        "tail_nodes_total": 9,
+        "tail_fully_enumerated": true
+      },
+      "low_cap": 200,
+      "high_cap": 800,
+      "policies": {
+        "Agent": {
+          "new_successes": 2,
+          "lost_successes": 0,
+          "changed_costs": 2,
+          "delta_coverage": 0.2222222222222222,
+          "delta_he_tail": 0.068764620710068,
+          "low": {
+            "n": 9,
+            "coverage": 0.7777777777777778,
+            "he_tail": 0.28256647560133885,
+            "mean_cost_success": 160.57142857142858,
+            "max_cost_success": 199
+          },
+          "high": {
+            "n": 9,
+            "coverage": 1.0,
+            "he_tail": 0.35133109631140685,
+            "mean_cost_success": 172.22222222222223,
+            "max_cost_success": 220
+          },
+          "tail_fraction": 0.007364975450081833,
+          "delta_he_population": 0.0005064497433638396,
+          "delta_coverage_population": null
+        },
+        "Trivial": {
+          "new_successes": 4,
+          "lost_successes": 0,
+          "changed_costs": 4,
+          "delta_coverage": 0.4444444444444444,
+          "delta_he_tail": 0.090217453276426,
+          "low": {
+            "n": 9,
+            "coverage": 0.5555555555555556,
+            "he_tail": 0.1609433770696374,
+            "mean_cost_success": 165.4,
+            "max_cost_success": 185
+          },
+          "high": {
+            "n": 9,
+            "coverage": 1.0,
+            "he_tail": 0.2511608303460634,
+            "mean_cost_success": 200.77777777777777,
+            "max_cost_success": 283
+          },
+          "tail_fraction": 0.007364975450081833,
+          "delta_he_population": 0.0006644493285497823,
+          "delta_coverage_population": null
+        }
+      }
+    }
+  ],
+  "cap_screen": "relevant on hubs; check population weighting and key claims"
+}

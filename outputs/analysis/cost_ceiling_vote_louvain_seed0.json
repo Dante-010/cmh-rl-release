@@ -1,0 +1,1449 @@
+{
+  "dataset": "vote",
+  "alg": "louvain",
+  "tau": 0.5,
+  "seed": 0,
+  "model": "logs/gated_ppo/vote/louvain/seed_0/best.pth",
+  "n_nodes": 178,
+  "max_cost": 3,
+  "add_sample": 60,
+  "beam": 4,
+  "detections": 14763,
+  "seconds": 40.1,
+  "mean_degree": 7.758426966292135,
+  "frac_degree_1": 0.2303370786516854,
+  "he_ceiling_structural": 0.5977665168195537,
+  "he_ceiling_oracle": 0.5362130239114846,
+  "frac_hideable_in_1": 0.8202247191011236,
+  "frac_hideable_within_max": 0.9325842696629213,
+  "rows": [
+    {
+      "node": 1,
+      "degree": 3,
+      "intra_degree": 3,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 14,
+      "degree": 4,
+      "intra_degree": 3,
+      "c_oracle": 1,
+      "c_agent": 4,
+      "c_best": 1
+    },
+    {
+      "node": 16,
+      "degree": 16,
+      "intra_degree": 16,
+      "c_oracle": 3,
+      "c_agent": 14,
+      "c_best": 3
+    },
+    {
+      "node": 27,
+      "degree": 12,
+      "intra_degree": 7,
+      "c_oracle": 1,
+      "c_agent": 3,
+      "c_best": 1
+    },
+    {
+      "node": 33,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 39,
+      "degree": 2,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 41,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 46,
+      "degree": 6,
+      "intra_degree": 6,
+      "c_oracle": null,
+      "c_agent": 8,
+      "c_best": 8
+    },
+    {
+      "node": 63,
+      "degree": 7,
+      "intra_degree": 5,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 64,
+      "degree": 33,
+      "intra_degree": 10,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 70,
+      "degree": 9,
+      "intra_degree": 4,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 75,
+      "degree": 92,
+      "intra_degree": 52,
+      "c_oracle": 1,
+      "c_agent": 3,
+      "c_best": 1
+    },
+    {
+      "node": 82,
+      "degree": 18,
+      "intra_degree": 17,
+      "c_oracle": 1,
+      "c_agent": 4,
+      "c_best": 1
+    },
+    {
+      "node": 84,
+      "degree": 7,
+      "intra_degree": 4,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 91,
+      "degree": 5,
+      "intra_degree": 5,
+      "c_oracle": 3,
+      "c_agent": 4,
+      "c_best": 3
+    },
+    {
+      "node": 93,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 95,
+      "degree": 2,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 97,
+      "degree": 2,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 101,
+      "degree": 4,
+      "intra_degree": 3,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 103,
+      "degree": 6,
+      "intra_degree": 4,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 111,
+      "degree": 4,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 118,
+      "degree": 4,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 119,
+      "degree": 13,
+      "intra_degree": 6,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 122,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 127,
+      "degree": 34,
+      "intra_degree": 27,
+      "c_oracle": 1,
+      "c_agent": 4,
+      "c_best": 1
+    },
+    {
+      "node": 133,
+      "degree": 2,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 4,
+      "c_best": 1
+    },
+    {
+      "node": 142,
+      "degree": 4,
+      "intra_degree": 4,
+      "c_oracle": 3,
+      "c_agent": 4,
+      "c_best": 3
+    },
+    {
+      "node": 143,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 145,
+      "degree": 4,
+      "intra_degree": 4,
+      "c_oracle": null,
+      "c_agent": 7,
+      "c_best": 7
+    },
+    {
+      "node": 149,
+      "degree": 66,
+      "intra_degree": 45,
+      "c_oracle": 1,
+      "c_agent": 5,
+      "c_best": 1
+    },
+    {
+      "node": 150,
+      "degree": 6,
+      "intra_degree": 6,
+      "c_oracle": 3,
+      "c_agent": 8,
+      "c_best": 3
+    },
+    {
+      "node": 153,
+      "degree": 2,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 174,
+      "degree": 2,
+      "intra_degree": 2,
+      "c_oracle": 2,
+      "c_agent": 2,
+      "c_best": 2
+    },
+    {
+      "node": 188,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 3,
+      "c_best": 1
+    },
+    {
+      "node": 191,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 193,
+      "degree": 2,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 194,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 195,
+      "degree": 10,
+      "intra_degree": 5,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 208,
+      "degree": 14,
+      "intra_degree": 9,
+      "c_oracle": 1,
+      "c_agent": 4,
+      "c_best": 1
+    },
+    {
+      "node": 209,
+      "degree": 9,
+      "intra_degree": 6,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 220,
+      "degree": 4,
+      "intra_degree": 3,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 223,
+      "degree": 2,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 224,
+      "degree": 2,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 225,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 227,
+      "degree": 22,
+      "intra_degree": 19,
+      "c_oracle": 3,
+      "c_agent": 15,
+      "c_best": 3
+    },
+    {
+      "node": 241,
+      "degree": 22,
+      "intra_degree": 11,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 244,
+      "degree": 24,
+      "intra_degree": 21,
+      "c_oracle": 1,
+      "c_agent": 13,
+      "c_best": 1
+    },
+    {
+      "node": 247,
+      "degree": 14,
+      "intra_degree": 14,
+      "c_oracle": null,
+      "c_agent": 8,
+      "c_best": 8
+    },
+    {
+      "node": 248,
+      "degree": 56,
+      "intra_degree": 43,
+      "c_oracle": 1,
+      "c_agent": 4,
+      "c_best": 1
+    },
+    {
+      "node": 249,
+      "degree": 21,
+      "intra_degree": 16,
+      "c_oracle": null,
+      "c_agent": 9,
+      "c_best": 9
+    },
+    {
+      "node": 256,
+      "degree": 10,
+      "intra_degree": 10,
+      "c_oracle": 1,
+      "c_agent": 5,
+      "c_best": 1
+    },
+    {
+      "node": 265,
+      "degree": 16,
+      "intra_degree": 15,
+      "c_oracle": 3,
+      "c_agent": 15,
+      "c_best": 3
+    },
+    {
+      "node": 266,
+      "degree": 13,
+      "intra_degree": 10,
+      "c_oracle": 1,
+      "c_agent": 8,
+      "c_best": 1
+    },
+    {
+      "node": 277,
+      "degree": 21,
+      "intra_degree": 21,
+      "c_oracle": null,
+      "c_agent": 12,
+      "c_best": 12
+    },
+    {
+      "node": 281,
+      "degree": 16,
+      "intra_degree": 12,
+      "c_oracle": 2,
+      "c_agent": 7,
+      "c_best": 2
+    },
+    {
+      "node": 282,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 3,
+      "c_best": 1
+    },
+    {
+      "node": 288,
+      "degree": 3,
+      "intra_degree": 3,
+      "c_oracle": 1,
+      "c_agent": 3,
+      "c_best": 1
+    },
+    {
+      "node": 294,
+      "degree": 4,
+      "intra_degree": 3,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 297,
+      "degree": 4,
+      "intra_degree": 3,
+      "c_oracle": 2,
+      "c_agent": 2,
+      "c_best": 2
+    },
+    {
+      "node": 298,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 308,
+      "degree": 35,
+      "intra_degree": 14,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 310,
+      "degree": 18,
+      "intra_degree": 18,
+      "c_oracle": null,
+      "c_agent": 12,
+      "c_best": 12
+    },
+    {
+      "node": 317,
+      "degree": 4,
+      "intra_degree": 3,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 323,
+      "degree": 3,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 324,
+      "degree": 8,
+      "intra_degree": 8,
+      "c_oracle": 3,
+      "c_agent": 9,
+      "c_best": 3
+    },
+    {
+      "node": 327,
+      "degree": 16,
+      "intra_degree": 15,
+      "c_oracle": null,
+      "c_agent": 10,
+      "c_best": 10
+    },
+    {
+      "node": 332,
+      "degree": 5,
+      "intra_degree": 5,
+      "c_oracle": 1,
+      "c_agent": 5,
+      "c_best": 1
+    },
+    {
+      "node": 333,
+      "degree": 2,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 338,
+      "degree": 3,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 340,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 341,
+      "degree": 6,
+      "intra_degree": 4,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 343,
+      "degree": 3,
+      "intra_degree": 3,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 362,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 365,
+      "degree": 4,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 366,
+      "degree": 6,
+      "intra_degree": 4,
+      "c_oracle": 1,
+      "c_agent": 4,
+      "c_best": 1
+    },
+    {
+      "node": 380,
+      "degree": 13,
+      "intra_degree": 11,
+      "c_oracle": 1,
+      "c_agent": 5,
+      "c_best": 1
+    },
+    {
+      "node": 394,
+      "degree": 4,
+      "intra_degree": 3,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 400,
+      "degree": 22,
+      "intra_degree": 18,
+      "c_oracle": 1,
+      "c_agent": 3,
+      "c_best": 1
+    },
+    {
+      "node": 408,
+      "degree": 11,
+      "intra_degree": 10,
+      "c_oracle": 3,
+      "c_agent": 4,
+      "c_best": 3
+    },
+    {
+      "node": 414,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 429,
+      "degree": 7,
+      "intra_degree": 7,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 430,
+      "degree": 2,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 436,
+      "degree": 4,
+      "intra_degree": 4,
+      "c_oracle": 1,
+      "c_agent": 3,
+      "c_best": 1
+    },
+    {
+      "node": 444,
+      "degree": 50,
+      "intra_degree": 24,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 453,
+      "degree": 10,
+      "intra_degree": 10,
+      "c_oracle": 1,
+      "c_agent": 4,
+      "c_best": 1
+    },
+    {
+      "node": 455,
+      "degree": 17,
+      "intra_degree": 17,
+      "c_oracle": 2,
+      "c_agent": 11,
+      "c_best": 2
+    },
+    {
+      "node": 458,
+      "degree": 9,
+      "intra_degree": 7,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 461,
+      "degree": 3,
+      "intra_degree": 3,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 483,
+      "degree": 3,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 487,
+      "degree": 5,
+      "intra_degree": 5,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 488,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 497,
+      "degree": 2,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 498,
+      "degree": 2,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 501,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 504,
+      "degree": 3,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 505,
+      "degree": 7,
+      "intra_degree": 6,
+      "c_oracle": 1,
+      "c_agent": 4,
+      "c_best": 1
+    },
+    {
+      "node": 516,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 520,
+      "degree": 4,
+      "intra_degree": 4,
+      "c_oracle": 2,
+      "c_agent": 3,
+      "c_best": 2
+    },
+    {
+      "node": 523,
+      "degree": 19,
+      "intra_degree": 19,
+      "c_oracle": null,
+      "c_agent": 9,
+      "c_best": 9
+    },
+    {
+      "node": 533,
+      "degree": 3,
+      "intra_degree": 3,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 534,
+      "degree": 11,
+      "intra_degree": 10,
+      "c_oracle": 3,
+      "c_agent": 6,
+      "c_best": 3
+    },
+    {
+      "node": 537,
+      "degree": 5,
+      "intra_degree": 4,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 545,
+      "degree": 3,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 547,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 553,
+      "degree": 24,
+      "intra_degree": 19,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 556,
+      "degree": 3,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 560,
+      "degree": 3,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 561,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 564,
+      "degree": 3,
+      "intra_degree": 3,
+      "c_oracle": 1,
+      "c_agent": 3,
+      "c_best": 1
+    },
+    {
+      "node": 565,
+      "degree": 7,
+      "intra_degree": 7,
+      "c_oracle": 1,
+      "c_agent": 5,
+      "c_best": 1
+    },
+    {
+      "node": 573,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 581,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 587,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 589,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 593,
+      "degree": 10,
+      "intra_degree": 9,
+      "c_oracle": 1,
+      "c_agent": 5,
+      "c_best": 1
+    },
+    {
+      "node": 597,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 601,
+      "degree": 11,
+      "intra_degree": 11,
+      "c_oracle": 1,
+      "c_agent": 3,
+      "c_best": 1
+    },
+    {
+      "node": 603,
+      "degree": 6,
+      "intra_degree": 6,
+      "c_oracle": 1,
+      "c_agent": 3,
+      "c_best": 1
+    },
+    {
+      "node": 610,
+      "degree": 14,
+      "intra_degree": 8,
+      "c_oracle": 1,
+      "c_agent": 3,
+      "c_best": 1
+    },
+    {
+      "node": 616,
+      "degree": 5,
+      "intra_degree": 3,
+      "c_oracle": 1,
+      "c_agent": 3,
+      "c_best": 1
+    },
+    {
+      "node": 617,
+      "degree": 5,
+      "intra_degree": 4,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 620,
+      "degree": 2,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 625,
+      "degree": 4,
+      "intra_degree": 3,
+      "c_oracle": 1,
+      "c_agent": 3,
+      "c_best": 1
+    },
+    {
+      "node": 626,
+      "degree": 8,
+      "intra_degree": 7,
+      "c_oracle": null,
+      "c_agent": 8,
+      "c_best": 8
+    },
+    {
+      "node": 627,
+      "degree": 43,
+      "intra_degree": 41,
+      "c_oracle": 1,
+      "c_agent": 23,
+      "c_best": 1
+    },
+    {
+      "node": 633,
+      "degree": 18,
+      "intra_degree": 17,
+      "c_oracle": 2,
+      "c_agent": 10,
+      "c_best": 2
+    },
+    {
+      "node": 640,
+      "degree": 9,
+      "intra_degree": 8,
+      "c_oracle": null,
+      "c_agent": 8,
+      "c_best": 8
+    },
+    {
+      "node": 645,
+      "degree": 6,
+      "intra_degree": 3,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 649,
+      "degree": 19,
+      "intra_degree": 14,
+      "c_oracle": 1,
+      "c_agent": 5,
+      "c_best": 1
+    },
+    {
+      "node": 650,
+      "degree": 6,
+      "intra_degree": 4,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 655,
+      "degree": 10,
+      "intra_degree": 7,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 656,
+      "degree": 2,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 672,
+      "degree": 2,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 5,
+      "c_best": 1
+    },
+    {
+      "node": 676,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 684,
+      "degree": 3,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 695,
+      "degree": 12,
+      "intra_degree": 11,
+      "c_oracle": null,
+      "c_agent": 3,
+      "c_best": 3
+    },
+    {
+      "node": 696,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 699,
+      "degree": 2,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 4,
+      "c_best": 1
+    },
+    {
+      "node": 700,
+      "degree": 6,
+      "intra_degree": 5,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 714,
+      "degree": 6,
+      "intra_degree": 3,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 716,
+      "degree": 7,
+      "intra_degree": 4,
+      "c_oracle": 1,
+      "c_agent": 3,
+      "c_best": 1
+    },
+    {
+      "node": 717,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 720,
+      "degree": 3,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 722,
+      "degree": 6,
+      "intra_degree": 5,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 723,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 727,
+      "degree": 7,
+      "intra_degree": 7,
+      "c_oracle": 2,
+      "c_agent": 4,
+      "c_best": 2
+    },
+    {
+      "node": 736,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 747,
+      "degree": 2,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 765,
+      "degree": 2,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 773,
+      "degree": 3,
+      "intra_degree": 3,
+      "c_oracle": 1,
+      "c_agent": 4,
+      "c_best": 1
+    },
+    {
+      "node": 774,
+      "degree": 4,
+      "intra_degree": 4,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 776,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 780,
+      "degree": 2,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 783,
+      "degree": 2,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 787,
+      "degree": 13,
+      "intra_degree": 13,
+      "c_oracle": null,
+      "c_agent": 3,
+      "c_best": 3
+    },
+    {
+      "node": 794,
+      "degree": 9,
+      "intra_degree": 9,
+      "c_oracle": 1,
+      "c_agent": 3,
+      "c_best": 1
+    },
+    {
+      "node": 798,
+      "degree": 7,
+      "intra_degree": 6,
+      "c_oracle": 3,
+      "c_agent": 2,
+      "c_best": 2
+    },
+    {
+      "node": 799,
+      "degree": 4,
+      "intra_degree": 4,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 800,
+      "degree": 2,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 801,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 802,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 803,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 810,
+      "degree": 4,
+      "intra_degree": 4,
+      "c_oracle": 1,
+      "c_agent": 3,
+      "c_best": 1
+    },
+    {
+      "node": 811,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 818,
+      "degree": 3,
+      "intra_degree": 3,
+      "c_oracle": 2,
+      "c_agent": 2,
+      "c_best": 2
+    },
+    {
+      "node": 824,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 829,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 838,
+      "degree": 3,
+      "intra_degree": 3,
+      "c_oracle": 1,
+      "c_agent": 3,
+      "c_best": 1
+    },
+    {
+      "node": 839,
+      "degree": 6,
+      "intra_degree": 6,
+      "c_oracle": 2,
+      "c_agent": 2,
+      "c_best": 2
+    },
+    {
+      "node": 849,
+      "degree": 2,
+      "intra_degree": 2,
+      "c_oracle": 1,
+      "c_agent": 3,
+      "c_best": 1
+    },
+    {
+      "node": 850,
+      "degree": 4,
+      "intra_degree": 4,
+      "c_oracle": 2,
+      "c_agent": 3,
+      "c_best": 2
+    },
+    {
+      "node": 855,
+      "degree": 3,
+      "intra_degree": 3,
+      "c_oracle": 1,
+      "c_agent": 3,
+      "c_best": 1
+    },
+    {
+      "node": 856,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 860,
+      "degree": 3,
+      "intra_degree": 3,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 862,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 864,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 876,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 887,
+      "degree": 1,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    }
+  ],
+  "he_agent": 0.37592165013424506,
+  "mean_cost_agent": 3.067415730337079,
+  "frac_agent_optimal": 0.46987951807228917,
+  "mean_excess_edits": 1.5240963855421688
+}

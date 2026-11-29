@@ -1,0 +1,103 @@
+{
+  "episodes": [
+    32,
+    60
+  ],
+  "train_sr": [
+    0.5,
+    0.75
+  ],
+  "mean_reward": [
+    0.17609953703703704,
+    0.3072792658730159
+  ],
+  "mean_steps": [
+    1.9375,
+    2.357142857142857
+  ],
+  "final_similarity": [
+    0.09375,
+    0.0
+  ],
+  "add_ratio": [
+    0.90625,
+    1.0
+  ],
+  "policy_loss": [
+    -0.02972214888123905,
+    -0.020335171119989576
+  ],
+  "value_loss": [
+    0.2135690358631751,
+    0.04907312566364134
+  ],
+  "entropy": [
+    1.6231542124467737,
+    1.5376600292888847
+  ],
+  "clip_frac": [
+    0.1213235294117647,
+    0.13851351401693113
+  ],
+  "grad_norm": [
+    8.444198741889853,
+    2.670875486181611
+  ],
+  "val": [
+    {
+      "sr": 0.5714285714285714,
+      "hiding_efficiency": 0.11428571428571428,
+      "mean_sim": 0.0,
+      "mean_steps": 3.2857142857142856,
+      "mean_cost": 0.6714285714285715,
+      "k": 0.9428571428571428,
+      "n": 7,
+      "episode": 60
+    }
+  ],
+  "config": {
+    "total_episodes": 60,
+    "episodes_per_update": 32,
+    "gamma": 1.0,
+    "gae_lambda": 0.95,
+    "clip_eps": 0.2,
+    "k_epochs": 4,
+    "minibatch_size": 32,
+    "max_batch_edges": 300000,
+    "entropy_coeff": 0.01,
+    "seed": 0,
+    "mode_order": "free",
+    "run_tag": "stop2smoke",
+    "n_val_nodes": 7,
+    "edge_budget": 10,
+    "tau": 0.5,
+    "state_dim": 8,
+    "hidden_size": 128,
+    "num_layers": 2,
+    "heads": 4,
+    "local": false,
+    "arch": "single",
+    "encoder": "gatv2",
+    "eval_goal_check": "log",
+    "n_parameters": 102786,
+    "algo": "ppo",
+    "mode_prior": "none",
+    "legacy_features": false,
+    "drop_features": [],
+    "original_budget": false,
+    "reward_scheme": "horizon_normalized",
+    "budget_cap": 400,
+    "horizon_factor": 2.0,
+    "horizon_min": 10,
+    "patience": null,
+    "edge_dim": null,
+    "extra_node_features": [],
+    "overlap_goal": "one",
+    "stop_action": true,
+    "terminal": "he_k",
+    "init_ckpt": "/home/dante/code/tesis/codigo_tesis/community_membership_hiding/logs/gated_ppo/kar/greedy/seed_0_rwhek/best.pth",
+    "freeze_actor": false,
+    "lm_feats": true,
+    "terminal_R": 1
+  }
+}

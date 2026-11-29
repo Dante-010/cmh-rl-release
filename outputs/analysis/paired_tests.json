@@ -1,0 +1,1040 @@
+{
+ "sr": [
+  {
+   "a": 0.95,
+   "b": 0.8766666666666667,
+   "diff": 0.07333333333333333,
+   "ci": [
+    0.03777777777777777,
+    0.11111111111111109
+   ],
+   "p": 0.00011999880001199988,
+   "test": "permutaci\u00f3n de signos",
+   "n": 300,
+   "a_only": 30,
+   "b_only": 24,
+   "block": "kar/greedy",
+   "home": true,
+   "seeds": 3,
+   "models": [
+    "kar-greedy-seed_0",
+    "kar-greedy-seed_1",
+    "kar-greedy-seed_2"
+   ],
+   "p_holm": 0.0015599844001559986
+  },
+  {
+   "a": 0.99375,
+   "b": 0.98,
+   "diff": 0.01375,
+   "ci": [
+    0.0008333333333333334,
+    0.029166666666666667
+   ],
+   "p": 0.05764942350576494,
+   "test": "permutaci\u00f3n de signos",
+   "n": 300,
+   "a_only": 6,
+   "b_only": 7,
+   "block": "words/greedy",
+   "home": true,
+   "seeds": 8,
+   "models": [
+    "words-greedy-seed_0",
+    "words-greedy-seed_1",
+    "words-greedy-seed_2",
+    "words-greedy-seed_3",
+    "words-greedy-seed_4",
+    "words-greedy-seed_5",
+    "words-greedy-seed_6",
+    "words-greedy-seed_7"
+   ],
+   "p_holm": 0.5764942350576494
+  },
+  {
+   "a": 0.8433333333333334,
+   "b": 0.8233333333333334,
+   "diff": 0.02,
+   "ci": [
+    -0.04,
+    0.07666666666666666
+   ],
+   "p": 0.5764306261883931,
+   "test": "McNemar exacta",
+   "n": 300,
+   "a_only": 43,
+   "b_only": 37,
+   "block": "words/louvain",
+   "home": true,
+   "seeds": 1,
+   "models": [
+    "words-louvain-seed_0"
+   ],
+   "p_holm": 1.0
+  },
+  {
+   "a": 0.8670833333333333,
+   "b": 0.84,
+   "diff": 0.027083333333333334,
+   "ci": [
+    -0.0033333333333333335,
+    0.059166666666666666
+   ],
+   "p": 0.09315906840931591,
+   "test": "permutaci\u00f3n de signos",
+   "n": 300,
+   "a_only": 33,
+   "b_only": 42,
+   "block": "vote/greedy",
+   "home": true,
+   "seeds": 8,
+   "models": [
+    "vote-greedy-seed_0",
+    "vote-greedy-seed_1",
+    "vote-greedy-seed_2",
+    "vote-greedy-seed_3",
+    "vote-greedy-seed_4",
+    "vote-greedy-seed_5",
+    "vote-greedy-seed_6",
+    "vote-greedy-seed_7"
+   ],
+   "p_holm": 0.8384316156838432
+  },
+  {
+   "a": 0.68125,
+   "b": 0.6941666666666667,
+   "diff": -0.012916666666666667,
+   "ci": [
+    -0.03833333333333333,
+    0.012083333333333333
+   ],
+   "p": 0.33437665623343765,
+   "test": "permutaci\u00f3n de signos",
+   "n": 300,
+   "a_only": 98,
+   "b_only": 113,
+   "block": "vote/louvain",
+   "home": true,
+   "seeds": 8,
+   "models": [
+    "vote-louvain-seed_0",
+    "vote-louvain-seed_1",
+    "vote-louvain-seed_2",
+    "vote-louvain-seed_3",
+    "vote-louvain-seed_4",
+    "vote-louvain-seed_5",
+    "vote-louvain-seed_6",
+    "vote-louvain-seed_7"
+   ],
+   "p_holm": 1.0
+  },
+  {
+   "a": 0.9277777777777777,
+   "b": 0.7466666666666667,
+   "diff": 0.1811111111111111,
+   "ci": [
+    0.14111111111111113,
+    0.22222222222222224
+   ],
+   "p": 9.99990000099999e-06,
+   "test": "permutaci\u00f3n de signos",
+   "n": 300,
+   "a_only": 67,
+   "b_only": 9,
+   "block": "pow/greedy",
+   "home": true,
+   "seeds": 6,
+   "models": [
+    "pow-greedy-seed_0",
+    "pow-greedy-seed_1",
+    "pow-greedy-seed_2",
+    "pow-greedy-seed_3",
+    "pow-greedy-seed_4",
+    "pow-greedy-seed_5"
+   ],
+   "p_holm": 0.00014999850001499987
+  },
+  {
+   "a": 0.76,
+   "b": 0.77,
+   "diff": -0.01,
+   "ci": [
+    -0.03,
+    0.0
+   ],
+   "p": 1.0,
+   "test": "McNemar exacta",
+   "n": 100,
+   "a_only": 0,
+   "b_only": 1,
+   "block": "fb-75/greedy",
+   "home": false,
+   "seeds": 1,
+   "models": [
+    "vote-greedy-seed_0"
+   ],
+   "p_holm": 1.0
+  },
+  {
+   "a": 0.45,
+   "b": 0.5,
+   "diff": -0.05,
+   "ci": [
+    -0.17,
+    0.08
+   ],
+   "p": 0.5327092552361137,
+   "test": "McNemar exacta",
+   "n": 100,
+   "a_only": 18,
+   "b_only": 23,
+   "block": "fb-75/louvain",
+   "home": true,
+   "seeds": 1,
+   "models": [
+    "fb-75-louvain-seed_0"
+   ],
+   "p_holm": 1.0
+  },
+  {
+   "a": 0.9511111111111112,
+   "b": 0.76,
+   "diff": 0.1911111111111111,
+   "ci": [
+    0.14555555555555555,
+    0.23777777777777775
+   ],
+   "p": 9.99990000099999e-06,
+   "test": "permutaci\u00f3n de signos",
+   "n": 300,
+   "a_only": 72,
+   "b_only": 7,
+   "block": "polb/greedy",
+   "home": true,
+   "seeds": 3,
+   "models": [
+    "polb-greedy-seed_0",
+    "polb-greedy-seed_1",
+    "polb-greedy-seed_2"
+   ],
+   "p_holm": 0.00014999850001499987
+  },
+  {
+   "a": 0.68,
+   "b": 0.7133333333333334,
+   "diff": -0.03333333333333333,
+   "ci": [
+    -0.09,
+    0.023333333333333334
+   ],
+   "p": 0.3081682319436807,
+   "test": "McNemar exacta",
+   "n": 300,
+   "a_only": 34,
+   "b_only": 44,
+   "block": "polb/louvain",
+   "home": true,
+   "seeds": 1,
+   "models": [
+    "polb-louvain-seed_0"
+   ],
+   "p_holm": 1.0
+  },
+  {
+   "a": 0.967777777777778,
+   "b": 0.9033333333333333,
+   "diff": 0.06444444444444444,
+   "ci": [
+    0.03333333333333333,
+    0.09777777777777776
+   ],
+   "p": 0.00013999860001399987,
+   "test": "permutaci\u00f3n de signos",
+   "n": 300,
+   "a_only": 25,
+   "b_only": 12,
+   "block": "football/greedy",
+   "home": true,
+   "seeds": 3,
+   "models": [
+    "football-greedy-seed_0",
+    "football-greedy-seed_1",
+    "football-greedy-seed_2"
+   ],
+   "p_holm": 0.0016799832001679984
+  },
+  {
+   "a": 0.9333333333333333,
+   "b": 0.93,
+   "diff": 0.0033333333333333335,
+   "ci": [
+    -0.03333333333333333,
+    0.04
+   ],
+   "p": 1.0,
+   "test": "McNemar exacta",
+   "n": 300,
+   "a_only": 16,
+   "b_only": 15,
+   "block": "football/louvain",
+   "home": true,
+   "seeds": 1,
+   "models": [
+    "football-louvain-seed_0"
+   ],
+   "p_holm": 1.0
+  },
+  {
+   "a": 0.7133333333333334,
+   "b": 0.69,
+   "diff": 0.023333333333333334,
+   "ci": [
+    -0.04666666666666667,
+    0.09333333333333334
+   ],
+   "p": 0.5760121204363976,
+   "test": "McNemar exacta",
+   "n": 300,
+   "a_only": 61,
+   "b_only": 54,
+   "block": "celegans/louvain",
+   "home": true,
+   "seeds": 1,
+   "models": [
+    "celegans-louvain-seed_0"
+   ],
+   "p_holm": 1.0
+  },
+  {
+   "a": 0.7633333333333333,
+   "b": 0.73,
+   "diff": 0.03333333333333333,
+   "ci": [
+    -0.023333333333333334,
+    0.09
+   ],
+   "p": 0.2887842804141049,
+   "test": "McNemar exacta",
+   "n": 300,
+   "a_only": 41,
+   "b_only": 31,
+   "block": "email/louvain",
+   "home": true,
+   "seeds": 1,
+   "models": [
+    "email-louvain-seed_0"
+   ],
+   "p_holm": 1.0
+  },
+  {
+   "a": 0.8066666666666666,
+   "b": 0.6866666666666666,
+   "diff": 0.12,
+   "ci": [
+    0.06,
+    0.18333333333333332
+   ],
+   "p": 0.000261683232376927,
+   "test": "McNemar exacta",
+   "n": 300,
+   "a_only": 65,
+   "b_only": 29,
+   "block": "polblogs/louvain",
+   "home": true,
+   "seeds": 1,
+   "models": [
+    "polblogs-louvain-seed_0"
+   ],
+   "p_holm": 0.002878515556146197
+  }
+ ],
+ "he_none": [
+  {
+   "a": 0.45257280319535215,
+   "b": 0.32274237472766887,
+   "diff": 0.12983042846768336,
+   "ci": [
+    0.10492078794480754,
+    0.15520738925199712
+   ],
+   "p": 9.99990000099999e-06,
+   "test": "permutaci\u00f3n de signos",
+   "n": 300,
+   "a_only": 142,
+   "b_only": 29,
+   "block": "kar/greedy",
+   "home": true,
+   "seeds": 3,
+   "models": [
+    "kar-greedy-seed_0",
+    "kar-greedy-seed_1",
+    "kar-greedy-seed_2"
+   ],
+   "p_holm": 0.00014999850001499987
+  },
+  {
+   "a": 0.659508810837855,
+   "b": 0.6397122821933747,
+   "diff": 0.019796528644480324,
+   "ci": [
+    0.008030204325319866,
+    0.0322317120126994
+   ],
+   "p": 0.0011799882001179989,
+   "test": "permutaci\u00f3n de signos",
+   "n": 300,
+   "a_only": 74,
+   "b_only": 99,
+   "block": "words/greedy",
+   "home": true,
+   "seeds": 8,
+   "models": [
+    "words-greedy-seed_0",
+    "words-greedy-seed_1",
+    "words-greedy-seed_2",
+    "words-greedy-seed_3",
+    "words-greedy-seed_4",
+    "words-greedy-seed_5",
+    "words-greedy-seed_6",
+    "words-greedy-seed_7"
+   ],
+   "p_holm": 0.009439905600943991
+  },
+  {
+   "a": 0.5079856795087888,
+   "b": 0.5708764547777152,
+   "diff": -0.06289077526892652,
+   "ci": [
+    -0.10643570434195435,
+    -0.019707678156732838
+   ],
+   "p": 0.0045799542004579955,
+   "test": "permutaci\u00f3n de signos",
+   "n": 300,
+   "a_only": 42,
+   "b_only": 75,
+   "block": "words/louvain",
+   "home": true,
+   "seeds": 1,
+   "models": [
+    "words-louvain-seed_0"
+   ],
+   "p_holm": 0.03205967940320597
+  },
+  {
+   "a": 0.38607828259784255,
+   "b": 0.33050862893141014,
+   "diff": 0.05556965366643238,
+   "ci": [
+    0.033347131655053826,
+    0.07899490889220771
+   ],
+   "p": 1.999980000199998e-05,
+   "test": "permutaci\u00f3n de signos",
+   "n": 300,
+   "a_only": 109,
+   "b_only": 88,
+   "block": "vote/greedy",
+   "home": true,
+   "seeds": 8,
+   "models": [
+    "vote-greedy-seed_0",
+    "vote-greedy-seed_1",
+    "vote-greedy-seed_2",
+    "vote-greedy-seed_3",
+    "vote-greedy-seed_4",
+    "vote-greedy-seed_5",
+    "vote-greedy-seed_6",
+    "vote-greedy-seed_7"
+   ],
+   "p_holm": 0.00017999820001799984
+  },
+  {
+   "a": 0.2100365927544559,
+   "b": 0.19218365877326515,
+   "diff": 0.01785293398119074,
+   "ci": [
+    0.00378084446315643,
+    0.03150517391193726
+   ],
+   "p": 0.013139868601313987,
+   "test": "permutaci\u00f3n de signos",
+   "n": 300,
+   "a_only": 120,
+   "b_only": 82,
+   "block": "vote/louvain",
+   "home": true,
+   "seeds": 8,
+   "models": [
+    "vote-louvain-seed_0",
+    "vote-louvain-seed_1",
+    "vote-louvain-seed_2",
+    "vote-louvain-seed_3",
+    "vote-louvain-seed_4",
+    "vote-louvain-seed_5",
+    "vote-louvain-seed_6",
+    "vote-louvain-seed_7"
+   ],
+   "p_holm": 0.06569934300656993
+  },
+  {
+   "a": 0.21132936507936512,
+   "b": 0.14586111111111114,
+   "diff": 0.06546825396825398,
+   "ci": [
+    0.043155952380952385,
+    0.08809183201058197
+   ],
+   "p": 9.99990000099999e-06,
+   "test": "permutaci\u00f3n de signos",
+   "n": 300,
+   "a_only": 81,
+   "b_only": 40,
+   "block": "pow/greedy",
+   "home": true,
+   "seeds": 6,
+   "models": [
+    "pow-greedy-seed_0",
+    "pow-greedy-seed_1",
+    "pow-greedy-seed_2",
+    "pow-greedy-seed_3",
+    "pow-greedy-seed_4",
+    "pow-greedy-seed_5"
+   ],
+   "p_holm": 0.00014999850001499987
+  },
+  {
+   "a": 0.4124658005384173,
+   "b": 0.40866370235044,
+   "diff": 0.0038020981879774395,
+   "ci": [
+    -0.004392832806457843,
+    0.010308508609026724
+   ],
+   "p": 0.3705062949370506,
+   "test": "permutaci\u00f3n de signos",
+   "n": 100,
+   "a_only": 21,
+   "b_only": 7,
+   "block": "fb-75/greedy",
+   "home": false,
+   "seeds": 1,
+   "models": [
+    "vote-greedy-seed_0"
+   ],
+   "p_holm": 0.8136518634813652
+  },
+  {
+   "a": 0.4120241019567953,
+   "b": 0.45367875280018544,
+   "diff": -0.04165465084339011,
+   "ci": [
+    -0.1149090369450813,
+    0.031111587246696947
+   ],
+   "p": 0.27121728782712173,
+   "test": "permutaci\u00f3n de signos",
+   "n": 100,
+   "a_only": 18,
+   "b_only": 23,
+   "block": "fb-75/louvain",
+   "home": true,
+   "seeds": 1,
+   "models": [
+    "fb-75-louvain-seed_0"
+   ],
+   "p_holm": 0.8136518634813652
+  },
+  {
+   "a": 0.5611195076394353,
+   "b": 0.21722361322252623,
+   "diff": 0.34389589441690893,
+   "ci": [
+    0.31203592641322714,
+    0.3748475808960228
+   ],
+   "p": 9.99990000099999e-06,
+   "test": "permutaci\u00f3n de signos",
+   "n": 300,
+   "a_only": 226,
+   "b_only": 18,
+   "block": "polb/greedy",
+   "home": true,
+   "seeds": 3,
+   "models": [
+    "polb-greedy-seed_0",
+    "polb-greedy-seed_1",
+    "polb-greedy-seed_2"
+   ],
+   "p_holm": 0.00014999850001499987
+  },
+  {
+   "a": 0.32389980076284425,
+   "b": 0.20751655281111805,
+   "diff": 0.11638324795172622,
+   "ci": [
+    0.08080023294640144,
+    0.15163020337251312
+   ],
+   "p": 9.99990000099999e-06,
+   "test": "permutaci\u00f3n de signos",
+   "n": 300,
+   "a_only": 124,
+   "b_only": 40,
+   "block": "polb/louvain",
+   "home": true,
+   "seeds": 1,
+   "models": [
+    "polb-louvain-seed_0"
+   ],
+   "p_holm": 0.00014999850001499987
+  },
+  {
+   "a": 0.6602241462241462,
+   "b": 0.49680579605579595,
+   "diff": 0.16341835016835016,
+   "ci": [
+    0.13476258417508416,
+    0.19291174242424242
+   ],
+   "p": 9.99990000099999e-06,
+   "test": "permutaci\u00f3n de signos",
+   "n": 300,
+   "a_only": 172,
+   "b_only": 47,
+   "block": "football/greedy",
+   "home": true,
+   "seeds": 3,
+   "models": [
+    "football-greedy-seed_0",
+    "football-greedy-seed_1",
+    "football-greedy-seed_2"
+   ],
+   "p_holm": 0.00014999850001499987
+  },
+  {
+   "a": 0.36554978354978357,
+   "b": 0.3833838383838383,
+   "diff": -0.017834054834054834,
+   "ci": [
+    -0.04188630351130351,
+    0.006118127705627703
+   ],
+   "p": 0.14592854071459285,
+   "test": "permutaci\u00f3n de signos",
+   "n": 300,
+   "a_only": 51,
+   "b_only": 69,
+   "block": "football/louvain",
+   "home": true,
+   "seeds": 1,
+   "models": [
+    "football-louvain-seed_0"
+   ],
+   "p_holm": 0.5837141628583714
+  },
+  {
+   "a": 0.3691310072618513,
+   "b": 0.29704034660627954,
+   "diff": 0.07209066065557171,
+   "ci": [
+    0.021572222713932235,
+    0.12205925782806717
+   ],
+   "p": 0.005329946700532995,
+   "test": "permutaci\u00f3n de signos",
+   "n": 300,
+   "a_only": 112,
+   "b_only": 68,
+   "block": "celegans/louvain",
+   "home": true,
+   "seeds": 1,
+   "models": [
+    "celegans-louvain-seed_0"
+   ],
+   "p_holm": 0.03205967940320597
+  },
+  {
+   "a": 0.2373846528187021,
+   "b": 0.2367174158202946,
+   "diff": 0.0006672369984074885,
+   "ci": [
+    -0.03859658438966448,
+    0.04007600241719883
+   ],
+   "p": 0.973230267697323,
+   "test": "permutaci\u00f3n de signos",
+   "n": 300,
+   "a_only": 64,
+   "b_only": 68,
+   "block": "email/louvain",
+   "home": true,
+   "seeds": 1,
+   "models": [
+    "email-louvain-seed_0"
+   ],
+   "p_holm": 0.973230267697323
+  },
+  {
+   "a": 0.38444635422653534,
+   "b": 0.10654776887728587,
+   "diff": 0.27789858534924944,
+   "ci": [
+    0.23734611079966245,
+    0.3174598239354043
+   ],
+   "p": 9.99990000099999e-06,
+   "test": "permutaci\u00f3n de signos",
+   "n": 300,
+   "a_only": 181,
+   "b_only": 50,
+   "block": "polblogs/louvain",
+   "home": true,
+   "seeds": 1,
+   "models": [
+    "polblogs-louvain-seed_0"
+   ],
+   "p_holm": 0.00014999850001499987
+  }
+ ],
+ "ext_vs_trivial": [
+  {
+   "a": 0.8766666666666667,
+   "b": 0.59,
+   "diff": 0.2866666666666667,
+   "ci": [
+    0.23,
+    0.3433333333333333
+   ],
+   "p": 7.09532095861481e-21,
+   "test": "McNemar exacta",
+   "n": 300,
+   "a_only": 92,
+   "b_only": 6,
+   "block": "kar/greedy",
+   "method": "external-drl-agent",
+   "home": true,
+   "p_holm": 7.804853054476291e-20
+  },
+  {
+   "a": 0.8766666666666667,
+   "b": 0.7766666666666666,
+   "diff": 0.1,
+   "ci": [
+    0.04,
+    0.16
+   ],
+   "p": 0.0020602656809630745,
+   "test": "McNemar exacta",
+   "n": 300,
+   "a_only": 60,
+   "b_only": 30,
+   "block": "kar/greedy",
+   "method": "external-nabla-cmh",
+   "home": true,
+   "p_holm": 0.010301328404815372
+  },
+  {
+   "a": 0.8766666666666667,
+   "b": 0.7766666666666666,
+   "diff": 0.1,
+   "ci": [
+    0.04,
+    0.16333333333333333
+   ],
+   "p": 0.0020602656809630745,
+   "test": "McNemar exacta",
+   "n": 300,
+   "a_only": 60,
+   "b_only": 30,
+   "block": "kar/greedy",
+   "method": "external-nabla-cmh-proj",
+   "home": true,
+   "p_holm": 0.010301328404815372
+  },
+  {
+   "a": 0.98,
+   "b": 0.81,
+   "diff": 0.17,
+   "ci": [
+    0.12666666666666668,
+    0.21666666666666667
+   ],
+   "p": 8.554268404736831e-14,
+   "test": "McNemar exacta",
+   "n": 300,
+   "a_only": 53,
+   "b_only": 2,
+   "block": "words/greedy",
+   "method": "external-drl-agent",
+   "home": true,
+   "p_holm": 8.554268404736831e-13
+  },
+  {
+   "a": 0.98,
+   "b": 1.0,
+   "diff": -0.02,
+   "ci": [
+    -0.03666666666666667,
+    -0.006666666666666667
+   ],
+   "p": 0.03125,
+   "test": "McNemar exacta",
+   "n": 300,
+   "a_only": 0,
+   "b_only": 6,
+   "block": "words/greedy",
+   "method": "external-nabla-cmh",
+   "home": true,
+   "p_holm": 0.09375
+  },
+  {
+   "a": 0.98,
+   "b": 0.84,
+   "diff": 0.14,
+   "ci": [
+    0.1,
+    0.18
+   ],
+   "p": 4.547473508864641e-13,
+   "test": "McNemar exacta",
+   "n": 300,
+   "a_only": 42,
+   "b_only": 0,
+   "block": "words/greedy",
+   "method": "external-nabla-cmh-proj",
+   "home": true,
+   "p_holm": 4.092726157978177e-12
+  },
+  {
+   "a": 0.84,
+   "b": 0.6766666666666666,
+   "diff": 0.16333333333333333,
+   "ci": [
+    0.12,
+    0.21
+   ],
+   "p": 5.910882894255564e-12,
+   "test": "McNemar exacta",
+   "n": 300,
+   "a_only": 53,
+   "b_only": 4,
+   "block": "vote/greedy",
+   "method": "external-drl-agent",
+   "home": true,
+   "p_holm": 4.728706315404451e-11
+  },
+  {
+   "a": 0.84,
+   "b": 0.8166666666666667,
+   "diff": 0.023333333333333334,
+   "ci": [
+    -0.01,
+    0.056666666666666664
+   ],
+   "p": 0.2295229434967041,
+   "test": "McNemar exacta",
+   "n": 300,
+   "a_only": 16,
+   "b_only": 9,
+   "block": "vote/greedy",
+   "method": "external-nabla-cmh",
+   "home": true,
+   "p_holm": 0.4590458869934082
+  },
+  {
+   "a": 0.84,
+   "b": 0.73,
+   "diff": 0.11,
+   "ci": [
+    0.06666666666666667,
+    0.15333333333333332
+   ],
+   "p": 5.417768988991156e-07,
+   "test": "McNemar exacta",
+   "n": 300,
+   "a_only": 39,
+   "b_only": 6,
+   "block": "vote/greedy",
+   "method": "external-nabla-cmh-proj",
+   "home": true,
+   "p_holm": 3.2506613933946937e-06
+  },
+  {
+   "a": 0.7466666666666667,
+   "b": 0.41,
+   "diff": 0.33666666666666667,
+   "ci": [
+    0.2733333333333333,
+    0.39666666666666667
+   ],
+   "p": 3.2074622741366306e-22,
+   "test": "McNemar exacta",
+   "n": 300,
+   "a_only": 112,
+   "b_only": 11,
+   "block": "pow/greedy",
+   "method": "external-drl-agent",
+   "home": true,
+   "p_holm": 3.8489547289639565e-21
+  },
+  {
+   "a": 0.7466666666666667,
+   "b": 0.7633333333333333,
+   "diff": -0.016666666666666666,
+   "ci": [
+    -0.06333333333333334,
+    0.03
+   ],
+   "p": 0.5681724128491652,
+   "test": "McNemar exacta",
+   "n": 300,
+   "a_only": 22,
+   "b_only": 27,
+   "block": "pow/greedy",
+   "method": "external-nabla-cmh",
+   "home": true,
+   "p_holm": 0.5681724128491652
+  },
+  {
+   "a": 0.7466666666666667,
+   "b": 0.5633333333333334,
+   "diff": 0.18333333333333332,
+   "ci": [
+    0.12333333333333334,
+    0.24333333333333335
+   ],
+   "p": 7.72091844381201e-09,
+   "test": "McNemar exacta",
+   "n": 300,
+   "a_only": 74,
+   "b_only": 19,
+   "block": "pow/greedy",
+   "method": "external-nabla-cmh-proj",
+   "home": true,
+   "p_holm": 5.404642910668407e-08
+  }
+ ],
+ "edits": [
+  {
+   "cell": "celegans/louvain",
+   "seeds": 1,
+   "n": 294,
+   "agent": 3.2755102040816326,
+   "trivial": 3.8299319727891157,
+   "cheaper": 104,
+   "equal": 116,
+   "dearer": 74,
+   "p": 4.6693893129938647e-05,
+   "p_holm": 0.00028016335877963187
+  },
+  {
+   "cell": "email/louvain",
+   "seeds": 1,
+   "n": 400,
+   "agent": 11.0,
+   "trivial": 11.345,
+   "cheaper": 153,
+   "equal": 152,
+   "dearer": 95,
+   "p": 0.0027918976030000832,
+   "p_holm": 0.013959488015000417
+  },
+  {
+   "cell": "football/greedy",
+   "seeds": 3,
+   "n": 104,
+   "agent": 3.416666666666667,
+   "trivial": 4.8076923076923075,
+   "cheaper": 59,
+   "equal": 27,
+   "dearer": 18,
+   "p": 5.00940344594778e-09,
+   "p_holm": 3.506582412163446e-08
+  },
+  {
+   "cell": "football/louvain",
+   "seeds": 1,
+   "n": 114,
+   "agent": 6.333333333333333,
+   "trivial": 6.43859649122807,
+   "cheaper": 21,
+   "equal": 80,
+   "dearer": 13,
+   "p": 0.11077842163332785,
+   "p_holm": 0.2215568432666557
+  },
+  {
+   "cell": "polb/greedy",
+   "seeds": 3,
+   "n": 105,
+   "agent": 3.2095238095238097,
+   "trivial": 6.895238095238096,
+   "cheaper": 85,
+   "equal": 14,
+   "dearer": 6,
+   "p": 1.119888337339843e-15,
+   "p_holm": 1.0078995036058587e-14
+  },
+  {
+   "cell": "polb/louvain",
+   "seeds": 1,
+   "n": 105,
+   "agent": 3.980952380952381,
+   "trivial": 6.304761904761905,
+   "cheaper": 71,
+   "equal": 25,
+   "dearer": 9,
+   "p": 6.501308673003497e-11,
+   "p_holm": 5.201046938402798e-10
+  },
+  {
+   "cell": "polblogs/louvain",
+   "seeds": 1,
+   "n": 396,
+   "agent": 8.345959595959595,
+   "trivial": 21.67676767676768,
+   "cheaper": 324,
+   "equal": 61,
+   "dearer": 11,
+   "p": 2.809924930102462e-53,
+   "p_holm": 2.809924930102462e-52
+  },
+  {
+   "cell": "vote/greedy",
+   "seeds": 8,
+   "n": 345,
+   "agent": 2.455797101449275,
+   "trivial": 3.055072463768116,
+   "cheaper": 116,
+   "equal": 98,
+   "dearer": 131,
+   "p": 0.009337321147450253,
+   "p_holm": 0.03734928458980101
+  },
+  {
+   "cell": "vote/louvain",
+   "seeds": 8,
+   "n": 341,
+   "agent": 2.855205278592375,
+   "trivial": 3.1623900293255134,
+   "cheaper": 147,
+   "equal": 56,
+   "dearer": 138,
+   "p": 0.013414877570476177,
+   "p_holm": 0.04024463271142853
+  },
+  {
+   "cell": "words/louvain",
+   "seeds": 1,
+   "n": 111,
+   "agent": 1.2612612612612613,
+   "trivial": 1.3513513513513513,
+   "cheaper": 22,
+   "equal": 76,
+   "dearer": 13,
+   "p": 0.21657056261591023,
+   "p_holm": 0.2215568432666557
+  }
+ ]
+}

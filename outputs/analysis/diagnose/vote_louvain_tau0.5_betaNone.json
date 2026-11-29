@@ -1,0 +1,42 @@
+{
+  "cell": "vote/louvain \u03c4=0.5 \u03b2=None (budget 10)",
+  "dataset": "vote",
+  "alg": "louvain",
+  "tau": 0.5,
+  "beta": null,
+  "budget": 10,
+  "n_targets": 50,
+  "seed": 0,
+  "training_lift": [],
+  "detection_stability": {
+    "mean_sim": 0.7684183046564839,
+    "min_sim": 0.00851063829787234,
+    "spurious_success_rate": 0.12,
+    "reruns": 5,
+    "n_targets": 20
+  },
+  "one_step": {
+    "immediate_success_frac": 0.3677207202983216,
+    "sim_spread": 0.24724310624052642,
+    "best_vs_median_gap": 0.4228696096301872
+  },
+  "baselines": {
+    "random": {
+      "sr": 0.98,
+      "he": 0.22559898296465802,
+      "mean_steps": 4.6
+    },
+    "remove_first": {
+      "sr": 1.0,
+      "he": 0.27644793868729794,
+      "mean_steps": 3.16
+    },
+    "oracle": {
+      "sr": 0.98,
+      "he": 0.25027149758454104,
+      "mean_steps": 4.12
+    }
+  },
+  "headroom": 0.0,
+  "he_headroom": 0.024672514619883013
+}

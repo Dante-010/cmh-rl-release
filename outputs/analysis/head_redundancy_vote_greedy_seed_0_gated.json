@@ -1,0 +1,22 @@
+{
+  "model": "logs/gated_ppo/vote/greedy/seed_0_gated/best.pth",
+  "dataset": "vote",
+  "alg": "greedy",
+  "n_states": 400,
+  "heads_rho_all_nodes": -0.9941691476972246,
+  "heads_rho_within_add_set": -0.9953459303436687,
+  "heads_rho_within_remove_set": -0.9363455365835053,
+  "distilled_rho_vs_add_head": 0.998222469899059,
+  "distilled_rho_vs_remove_head": 0.9938270712224611,
+  "n_add_sets": 400,
+  "n_remove_sets": 335,
+  "control_untrained_vs_add": -0.014099605621251166,
+  "control_untrained_vs_remove": -0.010409906834290139,
+  "control_untrained_sd_add": 0.8825268010902376,
+  "control_untrained_sd_remove": 0.6464089990740061,
+  "control_untrained_max_abs_add": 0.9851096509025392,
+  "control_untrained_max_abs_remove": 0.8771426475046525,
+  "control_untrained_n_inits": 5,
+  "control_random_targets_a": -0.0005755207266548405,
+  "control_random_targets_b": 0.036136404897258466
+}

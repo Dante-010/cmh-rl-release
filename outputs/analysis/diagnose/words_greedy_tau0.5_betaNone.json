@@ -1,0 +1,42 @@
+{
+  "cell": "words/greedy \u03c4=0.5 \u03b2=None (budget 24)",
+  "dataset": "words",
+  "alg": "greedy",
+  "tau": 0.5,
+  "beta": null,
+  "budget": 24,
+  "n_targets": 50,
+  "seed": 0,
+  "training_lift": [],
+  "detection_stability": {
+    "mean_sim": 1.0,
+    "min_sim": 1.0,
+    "spurious_success_rate": 0.0,
+    "reruns": 5,
+    "n_targets": 20
+  },
+  "one_step": {
+    "immediate_success_frac": 0.34015321424046285,
+    "sim_spread": 0.25843033367818025,
+    "best_vs_median_gap": 0.5619188422851361
+  },
+  "baselines": {
+    "random": {
+      "sr": 1.0,
+      "he": 0.4887763823478109,
+      "mean_steps": 3.08
+    },
+    "remove_first": {
+      "sr": 1.0,
+      "he": 0.6057205651491366,
+      "mean_steps": 2.02
+    },
+    "oracle": {
+      "sr": 1.0,
+      "he": 0.7378720565149136,
+      "mean_steps": 1.06
+    }
+  },
+  "headroom": 0.0,
+  "he_headroom": 0.2490956741671027
+}

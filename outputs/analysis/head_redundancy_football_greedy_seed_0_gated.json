@@ -1,0 +1,22 @@
+{
+  "model": "logs/gated_ppo/football/greedy/seed_0_gated/best.pth",
+  "dataset": "football",
+  "alg": "greedy",
+  "n_states": 400,
+  "heads_rho_all_nodes": 0.44967953261375837,
+  "heads_rho_within_add_set": 0.8880819521870222,
+  "heads_rho_within_remove_set": 0.5223877876509455,
+  "distilled_rho_vs_add_head": 0.9996562997336919,
+  "distilled_rho_vs_remove_head": 0.9592680565048987,
+  "n_add_sets": 400,
+  "n_remove_sets": 380,
+  "control_untrained_vs_add": -0.21247143158439946,
+  "control_untrained_vs_remove": -0.25455821371610843,
+  "control_untrained_sd_add": 0.8193005593449756,
+  "control_untrained_sd_remove": 0.3419684236326058,
+  "control_untrained_max_abs_add": 0.8779052474451825,
+  "control_untrained_max_abs_remove": 0.4785617452722716,
+  "control_untrained_n_inits": 5,
+  "control_random_targets_a": 0.008402820316009441,
+  "control_random_targets_b": 0.054688995215311
+}

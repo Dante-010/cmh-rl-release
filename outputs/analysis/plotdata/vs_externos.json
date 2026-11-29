@@ -1,0 +1,98 @@
+[
+ {
+  "dataset": "kar",
+  "beta": 0.5,
+  "budget": 2,
+  "home": true,
+  "Agente": 0.7733333333333333,
+  "DRL original": 0.44666666666666666,
+  "$\\nabla$-CMH": 0.6733333333333333,
+  "$\\nabla$-proy.": 0.6733333333333333,
+  "Aleatoria": 0.48,
+  "Trivial": 0.6066666666666667
+ },
+ {
+  "dataset": "kar",
+  "beta": 1.0,
+  "budget": 4,
+  "home": true,
+  "Agente": 0.9766666666666667,
+  "DRL original": 0.59,
+  "$\\nabla$-CMH": 0.7766666666666666,
+  "$\\nabla$-proy.": 0.7766666666666666,
+  "Aleatoria": 0.6366666666666667,
+  "Trivial": 0.8766666666666667
+ },
+ {
+  "dataset": "words",
+  "beta": 0.5,
+  "budget": 3,
+  "home": true,
+  "Agente": 0.84,
+  "DRL original": 0.5733333333333334,
+  "$\\nabla$-CMH": 0.97,
+  "$\\nabla$-proy.": 0.8166666666666667,
+  "Aleatoria": 0.66,
+  "Trivial": 0.93
+ },
+ {
+  "dataset": "words",
+  "beta": 1.0,
+  "budget": 7,
+  "home": true,
+  "Agente": 0.9933333333333333,
+  "DRL original": 0.81,
+  "$\\nabla$-CMH": 1.0,
+  "$\\nabla$-proy.": 0.84,
+  "Aleatoria": 0.9033333333333333,
+  "Trivial": 0.98
+ },
+ {
+  "dataset": "vote",
+  "beta": 0.5,
+  "budget": 3,
+  "home": true,
+  "Agente": 0.8166666666666667,
+  "DRL original": 0.54,
+  "$\\nabla$-CMH": 0.7633333333333333,
+  "$\\nabla$-proy.": 0.7633333333333333,
+  "Aleatoria": 0.5966666666666667,
+  "Trivial": 0.72
+ },
+ {
+  "dataset": "vote",
+  "beta": 1.0,
+  "budget": 6,
+  "home": true,
+  "Agente": 0.9233333333333333,
+  "DRL original": 0.6766666666666666,
+  "$\\nabla$-CMH": 0.8166666666666667,
+  "$\\nabla$-proy.": 0.73,
+  "Aleatoria": 0.72,
+  "Trivial": 0.84
+ },
+ {
+  "dataset": "pow",
+  "beta": 0.5,
+  "budget": 1,
+  "home": true,
+  "Agente": 0.48333333333333334,
+  "DRL original": 0.4066666666666667,
+  "$\\nabla$-CMH": 0.4633333333333333,
+  "$\\nabla$-proy.": 0.5033333333333333,
+  "Aleatoria": 0.38,
+  "Trivial": 0.49333333333333335
+ },
+ {
+  "dataset": "pow",
+  "beta": 1.0,
+  "budget": 2,
+  "home": true,
+  "Agente": 0.95,
+  "DRL original": 0.41,
+  "$\\nabla$-CMH": 0.7633333333333333,
+  "$\\nabla$-proy.": 0.5633333333333334,
+  "Aleatoria": 0.5133333333333333,
+  "Trivial": 0.7466666666666667
+ }
+]

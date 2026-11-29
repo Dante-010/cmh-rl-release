@@ -1,0 +1,193 @@
+{
+  "dataset": "polb",
+  "alg": "greedy",
+  "tau": 0.5,
+  "seed": 0,
+  "model": "logs/gated_ppo/polb/greedy/seed_0/best.pth",
+  "n_nodes": 21,
+  "max_cost": 3,
+  "add_sample": 60,
+  "beam": 4,
+  "detections": 8776,
+  "seconds": 2.9,
+  "mean_degree": 9.80952380952381,
+  "frac_degree_1": 0.0,
+  "he_ceiling_structural": 0.8478770700199273,
+  "he_ceiling_oracle": 0.6355541812684669,
+  "frac_hideable_in_1": 0.14285714285714285,
+  "frac_hideable_within_max": 0.42857142857142855,
+  "rows": [
+    {
+      "node": 5,
+      "degree": 7,
+      "intra_degree": 7,
+      "c_oracle": 2,
+      "c_agent": 3,
+      "c_best": 2
+    },
+    {
+      "node": 12,
+      "degree": 25,
+      "intra_degree": 25,
+      "c_oracle": null,
+      "c_agent": 4,
+      "c_best": 4
+    },
+    {
+      "node": 17,
+      "degree": 5,
+      "intra_degree": 5,
+      "c_oracle": null,
+      "c_agent": 2,
+      "c_best": 2
+    },
+    {
+      "node": 27,
+      "degree": 9,
+      "intra_degree": 9,
+      "c_oracle": null,
+      "c_agent": 2,
+      "c_best": 2
+    },
+    {
+      "node": 33,
+      "degree": 15,
+      "intra_degree": 13,
+      "c_oracle": null,
+      "c_agent": 6,
+      "c_best": 6
+    },
+    {
+      "node": 36,
+      "degree": 9,
+      "intra_degree": 9,
+      "c_oracle": 3,
+      "c_agent": 2,
+      "c_best": 2
+    },
+    {
+      "node": 38,
+      "degree": 7,
+      "intra_degree": 7,
+      "c_oracle": null,
+      "c_agent": 2,
+      "c_best": 2
+    },
+    {
+      "node": 45,
+      "degree": 4,
+      "intra_degree": 3,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    },
+    {
+      "node": 49,
+      "degree": 3,
+      "intra_degree": 1,
+      "c_oracle": 1,
+      "c_agent": 1,
+      "c_best": 1
+    },
+    {
+      "node": 51,
+      "degree": 5,
+      "intra_degree": 3,
+      "c_oracle": null,
+      "c_agent": 3,
+      "c_best": 3
+    },
+    {
+      "node": 53,
+      "degree": 8,
+      "intra_degree": 8,
+      "c_oracle": null,
+      "c_agent": 2,
+      "c_best": 2
+    },
+    {
+      "node": 61,
+      "degree": 21,
+      "intra_degree": 18,
+      "c_oracle": 2,
+      "c_agent": 4,
+      "c_best": 2
+    },
+    {
+      "node": 62,
+      "degree": 22,
+      "intra_degree": 20,
+      "c_oracle": null,
+      "c_agent": 6,
+      "c_best": 6
+    },
+    {
+      "node": 64,
+      "degree": 7,
+      "intra_degree": 6,
+      "c_oracle": null,
+      "c_agent": 6,
+      "c_best": 6
+    },
+    {
+      "node": 65,
+      "degree": 21,
+      "intra_degree": 21,
+      "c_oracle": null,
+      "c_agent": 6,
+      "c_best": 6
+    },
+    {
+      "node": 74,
+      "degree": 14,
+      "intra_degree": 14,
+      "c_oracle": null,
+      "c_agent": 7,
+      "c_best": 7
+    },
+    {
+      "node": 79,
+      "degree": 5,
+      "intra_degree": 5,
+      "c_oracle": null,
+      "c_agent": 2,
+      "c_best": 2
+    },
+    {
+      "node": 96,
+      "degree": 6,
+      "intra_degree": 6,
+      "c_oracle": 3,
+      "c_agent": 5,
+      "c_best": 3
+    },
+    {
+      "node": 97,
+      "degree": 6,
+      "intra_degree": 6,
+      "c_oracle": 3,
+      "c_agent": 3,
+      "c_best": 3
+    },
+    {
+      "node": 100,
+      "degree": 4,
+      "intra_degree": 4,
+      "c_oracle": 2,
+      "c_agent": 2,
+      "c_best": 2
+    },
+    {
+      "node": 102,
+      "degree": 3,
+      "intra_degree": 3,
+      "c_oracle": 1,
+      "c_agent": 2,
+      "c_best": 1
+    }
+  ],
+  "he_agent": 0.5805655191369476,
+  "mean_cost_agent": 3.4285714285714284,
+  "frac_agent_optimal": 0.4444444444444444,
+  "mean_excess_edits": 0.6666666666666666
+}

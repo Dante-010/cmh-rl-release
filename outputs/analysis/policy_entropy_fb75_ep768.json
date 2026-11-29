@@ -1,0 +1,32 @@
+[
+  {
+    "dataset": "fb-75",
+    "alg": "louvain",
+    "checkpoint": "logs/runs/fb75_20261013/failed_oom_partial/best.pth",
+    "n_targets": 100,
+    "trained": {
+      "n_cand": 5207.54,
+      "n_comm": 10.0,
+      "h_node": 8.18474271774292,
+      "h_rel": 0.9565758923159905,
+      "h_comm": 1.6105123463949684,
+      "h_comm_unif": 1.7367725929728857,
+      "h_within": 6.574230371347952,
+      "h_within_unif": 6.8192596769348635,
+      "top_comm_mass": 0.3016872084579303,
+      "p_remove": 0.004124017633680488
+    },
+    "untrained": {
+      "n_cand": 5207.54,
+      "n_comm": 10.0,
+      "h_node": 8.5559384059906,
+      "h_rel": 0.9999890194168887,
+      "h_comm": 1.7355456801257452,
+      "h_comm_unif": 1.7367725929728857,
+      "h_within": 6.8203927258648545,
+      "h_within_unif": 6.8192596769348635,
+      "top_comm_mass": 0.27449333140437376,
+      "p_remove": 0.013996791109093465
+    }
+  }
+]

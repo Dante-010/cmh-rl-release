@@ -1,0 +1,31 @@
+{
+  "model": "logs/gated_ppo/vote/greedy/seed_0/best.pth",
+  "repeats": 7,
+  "device": "cuda",
+  "rows": [
+    {
+      "dataset": "vote",
+      "greedy": 0.004545183037407696,
+      "nodes": 889,
+      "edges": 2914,
+      "louvain": 0.001978593005333096,
+      "network": 0.0037907250225543976
+    },
+    {
+      "dataset": "fb-75",
+      "greedy": 1.4549956769915298,
+      "nodes": 6370,
+      "edges": 217654,
+      "louvain": 0.1962418199982494,
+      "network": 0.10474656103178859
+    },
+    {
+      "dataset": "amz",
+      "greedy": 98.17175808199681,
+      "nodes": 334864,
+      "edges": 925873,
+      "louvain": 1.311314641032368,
+      "network": 0.7297162920003757
+    }
+  ]
+}

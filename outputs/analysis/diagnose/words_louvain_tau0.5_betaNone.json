@@ -1,0 +1,42 @@
+{
+  "cell": "words/louvain \u03c4=0.5 \u03b2=None (budget 10)",
+  "dataset": "words",
+  "alg": "louvain",
+  "tau": 0.5,
+  "beta": null,
+  "budget": 10,
+  "n_targets": 50,
+  "seed": 0,
+  "training_lift": [],
+  "detection_stability": {
+    "mean_sim": 0.449093229386529,
+    "min_sim": 0.0,
+    "spurious_success_rate": 0.64,
+    "reruns": 5,
+    "n_targets": 20
+  },
+  "one_step": {
+    "immediate_success_frac": 0.6471391781998845,
+    "sim_spread": 0.23902829601491585,
+    "best_vs_median_gap": 0.334288524880922
+  },
+  "baselines": {
+    "random": {
+      "sr": 1.0,
+      "he": 0.6475558171986744,
+      "mean_steps": 1.54
+    },
+    "remove_first": {
+      "sr": 1.0,
+      "he": 0.6818851386708529,
+      "mean_steps": 1.58
+    },
+    "oracle": {
+      "sr": 1.0,
+      "he": 0.6801342229199372,
+      "mean_steps": 1.44
+    }
+  },
+  "headroom": 0.0,
+  "he_headroom": 0.032578405721262804
+}

@@ -1,0 +1,42 @@
+{
+  "cell": "celegans/greedy \u03c4=0.5 \u03b2=1.0 (budget 14)",
+  "dataset": "celegans",
+  "alg": "greedy",
+  "tau": 0.5,
+  "beta": 1.0,
+  "budget": 14,
+  "n_targets": 50,
+  "seed": 0,
+  "training_lift": [],
+  "detection_stability": {
+    "mean_sim": 1.0,
+    "min_sim": 1.0,
+    "spurious_success_rate": 0.0,
+    "reruns": 5,
+    "n_targets": 20
+  },
+  "one_step": {
+    "immediate_success_frac": 0.1312868220567644,
+    "sim_spread": 0.08736735495856893,
+    "best_vs_median_gap": 0.25966444175080333
+  },
+  "baselines": {
+    "random": {
+      "sr": 0.74,
+      "he": 0.27839542680812707,
+      "mean_steps": 7.96
+    },
+    "remove_first": {
+      "sr": 0.9,
+      "he": 0.3575460315582674,
+      "mean_steps": 6.4
+    },
+    "oracle": {
+      "sr": 0.88,
+      "he": 0.46628787938479016,
+      "mean_steps": 5.6
+    }
+  },
+  "headroom": 0.14,
+  "he_headroom": 0.1878924525766631
+}

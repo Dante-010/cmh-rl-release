@@ -1,0 +1,42 @@
+{
+  "cell": "polb/louvain \u03c4=0.5 \u03b2=1.0 (budget 8)",
+  "dataset": "polb",
+  "alg": "louvain",
+  "tau": 0.5,
+  "beta": 1.0,
+  "budget": 8,
+  "n_targets": 50,
+  "seed": 0,
+  "training_lift": [],
+  "detection_stability": {
+    "mean_sim": 0.9491117556422192,
+    "min_sim": 0.0,
+    "spurious_success_rate": 0.02,
+    "reruns": 5,
+    "n_targets": 20
+  },
+  "one_step": {
+    "immediate_success_frac": 0.05206952607571563,
+    "sim_spread": 0.09214799549562852,
+    "best_vs_median_gap": 0.3093948075934396
+  },
+  "baselines": {
+    "random": {
+      "sr": 0.58,
+      "he": 0.16532539682539682,
+      "mean_steps": 5.9
+    },
+    "remove_first": {
+      "sr": 0.74,
+      "he": 0.17336446886446885,
+      "mean_steps": 5.46
+    },
+    "oracle": {
+      "sr": 0.7,
+      "he": 0.2379761904761905,
+      "mean_steps": 5.26
+    }
+  },
+  "headroom": 0.12,
+  "he_headroom": 0.07265079365079369
+}

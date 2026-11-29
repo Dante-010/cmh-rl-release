@@ -1,0 +1,1 @@
+{"ds": "words", "alg": "demon", "R": 3, "tau": 0.5, "stats": {"n": 112, "m": 425, "n_comms": 1, "share_overlap": 0.0, "share_uncovered": 0.29464285714285715, "mean_memberships_covered": 1.0, "overlap_status_agreement": 1.0}, "n_users": 0, "seconds": 4.591500997543335, "records": []}

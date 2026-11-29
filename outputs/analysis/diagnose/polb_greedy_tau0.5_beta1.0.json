@@ -1,0 +1,42 @@
+{
+  "cell": "polb/greedy \u03c4=0.5 \u03b2=1.0 (budget 8)",
+  "dataset": "polb",
+  "alg": "greedy",
+  "tau": 0.5,
+  "beta": 1.0,
+  "budget": 8,
+  "n_targets": 50,
+  "seed": 0,
+  "training_lift": [],
+  "detection_stability": {
+    "mean_sim": 1.0,
+    "min_sim": 1.0,
+    "spurious_success_rate": 0.0,
+    "reruns": 5,
+    "n_targets": 20
+  },
+  "one_step": {
+    "immediate_success_frac": 0.05962431126296673,
+    "sim_spread": 0.04861269132047261,
+    "best_vs_median_gap": 0.12674754078275646
+  },
+  "baselines": {
+    "random": {
+      "sr": 0.66,
+      "he": 0.12991269841269842,
+      "mean_steps": 6.04
+    },
+    "remove_first": {
+      "sr": 0.7,
+      "he": 0.1736593406593407,
+      "mean_steps": 5.48
+    },
+    "oracle": {
+      "sr": 0.74,
+      "he": 0.3151120268620269,
+      "mean_steps": 4.7
+    }
+  },
+  "headroom": 0.07999999999999996,
+  "he_headroom": 0.18519932844932846
+}

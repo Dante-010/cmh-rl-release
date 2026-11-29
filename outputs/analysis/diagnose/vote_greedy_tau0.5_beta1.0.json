@@ -1,0 +1,61 @@
+{
+  "cell": "vote/greedy \u03c4=0.5 \u03b2=1.0 (budget 6)",
+  "dataset": "vote",
+  "alg": "greedy",
+  "tau": 0.5,
+  "beta": 1.0,
+  "budget": 6,
+  "n_targets": 50,
+  "seed": 0,
+  "training_lift": [
+    {
+      "run": "seed_90",
+      "val_sr": 0.9269662921348315,
+      "random_sr": 0.9044943820224719,
+      "lift": 0.022471910112359605
+    },
+    {
+      "run": "seed_90_gated",
+      "val_sr": 1.0,
+      "random_sr": 0.9044943820224719,
+      "lift": 0.0955056179775281
+    },
+    {
+      "run": "seed_90_remfirst",
+      "val_sr": 1.0,
+      "random_sr": 0.9044943820224719,
+      "lift": 0.0955056179775281
+    }
+  ],
+  "detection_stability": {
+    "mean_sim": 1.0,
+    "min_sim": 1.0,
+    "spurious_success_rate": 0.0,
+    "reruns": 5,
+    "n_targets": 20
+  },
+  "one_step": {
+    "immediate_success_frac": 0.2912093052745125,
+    "sim_spread": 0.18915500156989418,
+    "best_vs_median_gap": 0.39169731565806004
+  },
+  "baselines": {
+    "random": {
+      "sr": 0.72,
+      "he": 0.10333333333333332,
+      "mean_steps": 3.7
+    },
+    "remove_first": {
+      "sr": 0.9,
+      "he": 0.18082539682539683,
+      "mean_steps": 2.68
+    },
+    "oracle": {
+      "sr": 0.9,
+      "he": 0.3623936507936509,
+      "mean_steps": 1.94
+    }
+  },
+  "headroom": 0.18000000000000005,
+  "he_headroom": 0.25906031746031755
+}

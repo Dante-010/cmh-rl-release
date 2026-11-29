@@ -1,0 +1,72 @@
+{
+  "env": {
+    "dataset": "polblogs",
+    "alg": "louvain",
+    "tau": 0.5,
+    "model": "vote-louvain-seed_0",
+    "n_nodes": 100,
+    "seed": 42
+  },
+  "rows": [
+    {
+      "policy": "greedy",
+      "n_nodes": 100,
+      "agreement": 0.39,
+      "coverage_exact": 1.0,
+      "coverage_bisect": 1.0,
+      "he_exact": 0.4172,
+      "he_bisect": 0.3624,
+      "he_gap": -0.0548,
+      "mean_cost_error": 3.23,
+      "max_cost_error": 43,
+      "frac_overestimated": 0.46,
+      "frac_underestimated": 0.15,
+      "detections_exact": 14.96,
+      "detections_bisect": 6.39,
+      "seconds_exact": 28.7,
+      "seconds_bisect": 81.4,
+      "detection_saving": 2.34,
+      "speedup": 0.35
+    },
+    {
+      "policy": "random",
+      "n_nodes": 100,
+      "agreement": 0.22,
+      "coverage_exact": 1.0,
+      "coverage_bisect": 0.97,
+      "he_exact": 0.2633,
+      "he_bisect": 0.2096,
+      "he_gap": -0.0537,
+      "mean_cost_error": 2.289,
+      "max_cost_error": 43,
+      "frac_overestimated": 0.5361,
+      "frac_underestimated": 0.2371,
+      "detections_exact": 19.68,
+      "detections_bisect": 7.3,
+      "seconds_exact": 29.0,
+      "seconds_bisect": 60.7,
+      "detection_saving": 2.7,
+      "speedup": 0.48
+    },
+    {
+      "policy": "trivial",
+      "n_nodes": 100,
+      "agreement": 0.75,
+      "coverage_exact": 1.0,
+      "coverage_bisect": 1.0,
+      "he_exact": 0.114,
+      "he_bisect": 0.1178,
+      "he_gap": 0.0038,
+      "mean_cost_error": 0.09,
+      "max_cost_error": 9,
+      "frac_overestimated": 0.12,
+      "frac_underestimated": 0.13,
+      "detections_exact": 23.7,
+      "detections_bisect": 6.58,
+      "seconds_exact": 34.7,
+      "seconds_bisect": 33.5,
+      "detection_saving": 3.6,
+      "speedup": 1.04
+    }
+  ]
+}

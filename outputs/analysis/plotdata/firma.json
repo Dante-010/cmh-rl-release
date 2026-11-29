@@ -1,0 +1,586 @@
+{
+ "canonical": [
+  {
+   "cell": "celegans/louvain",
+   "model": "celegans-louvain-seed_0",
+   "n": 290,
+   "nodes": 297,
+   "trivial_fail": 0.02356902356902357,
+   "agent_fail": 0.0,
+   "Agent": {
+    "cut": 0.006896551724137931,
+    "keep": 0.9985632183908048,
+    "left": 1.0,
+    "add": 0.997828447339848
+   },
+   "Trivial": {
+    "cut": 3.9655172413793105,
+    "keep": 0.47853877707072434,
+    "left": 0.7965517241379311,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "email/louvain",
+   "model": "email-louvain-seed_0",
+   "n": 392,
+   "nodes": 400,
+   "trivial_fail": 0.02,
+   "agent_fail": 0.0,
+   "Agent": {
+    "cut": 11.063775510204081,
+    "keep": 0.33965741369437363,
+    "left": 0.7627551020408163,
+    "add": 0.0016114180478821363
+   },
+   "Trivial": {
+    "cut": 11.665816326530612,
+    "keep": 0.3266056515541208,
+    "left": 0.7270408163265306,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "football/greedy",
+   "model": "football-greedy-seed_0",
+   "n": 104,
+   "nodes": 115,
+   "trivial_fail": 0.09565217391304348,
+   "agent_fail": 0.0,
+   "Agent": {
+    "cut": 2.423076923076923,
+    "keep": 0.6912389693639694,
+    "left": 0.9230769230769231,
+    "add": 0.37623762376237624
+   },
+   "Trivial": {
+    "cut": 4.8076923076923075,
+    "keep": 0.40103507603507604,
+    "left": 0.7596153846153846,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "football/greedy",
+   "model": "football-greedy-seed_1",
+   "n": 104,
+   "nodes": 115,
+   "trivial_fail": 0.09565217391304348,
+   "agent_fail": 0.0,
+   "Agent": {
+    "cut": 2.173076923076923,
+    "keep": 0.7220234626484626,
+    "left": 0.9519230769230769,
+    "add": 0.47685185185185186
+   },
+   "Trivial": {
+    "cut": 4.8076923076923075,
+    "keep": 0.40103507603507604,
+    "left": 0.7596153846153846,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "football/greedy",
+   "model": "football-greedy-seed_2",
+   "n": 104,
+   "nodes": 115,
+   "trivial_fail": 0.09565217391304348,
+   "agent_fail": 0.0,
+   "Agent": {
+    "cut": 1.9134615384615385,
+    "keep": 0.7536473942723944,
+    "left": 0.9615384615384616,
+    "add": 0.5435779816513762
+   },
+   "Trivial": {
+    "cut": 4.8076923076923075,
+    "keep": 0.40103507603507604,
+    "left": 0.7596153846153846,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "football/louvain",
+   "model": "football-louvain-seed_0",
+   "n": 115,
+   "nodes": 115,
+   "trivial_fail": 0.0,
+   "agent_fail": 0.0,
+   "Agent": {
+    "cut": 6.28695652173913,
+    "keep": 0.18542788129744653,
+    "left": 0.7913043478260869,
+    "add": 0.018995929443690638
+   },
+   "Trivial": {
+    "cut": 6.4,
+    "keep": 0.16626293995859212,
+    "left": 0.782608695652174,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "polb/greedy",
+   "model": "polb-greedy-seed_0",
+   "n": 105,
+   "nodes": 105,
+   "trivial_fail": 0.0,
+   "agent_fail": 0.0,
+   "Agent": {
+    "cut": 1.0,
+    "keep": 0.8377383206111741,
+    "left": 0.9333333333333333,
+    "add": 0.6788990825688074
+   },
+   "Trivial": {
+    "cut": 6.895238095238096,
+    "keep": 0.1230544006055515,
+    "left": 0.34285714285714286,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "polb/greedy",
+   "model": "polb-greedy-seed_1",
+   "n": 105,
+   "nodes": 105,
+   "trivial_fail": 0.0,
+   "agent_fail": 0.0,
+   "Agent": {
+    "cut": 1.9523809523809523,
+    "keep": 0.7762333970580225,
+    "left": 0.9428571428571428,
+    "add": 0.45910290237467016
+   },
+   "Trivial": {
+    "cut": 6.895238095238096,
+    "keep": 0.1230544006055515,
+    "left": 0.34285714285714286,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "polb/greedy",
+   "model": "polb-greedy-seed_2",
+   "n": 105,
+   "nodes": 105,
+   "trivial_fail": 0.0,
+   "agent_fail": 0.0,
+   "Agent": {
+    "cut": 1.1333333333333333,
+    "keep": 0.8000280002950809,
+    "left": 0.8952380952380953,
+    "add": 0.6185897435897436
+   },
+   "Trivial": {
+    "cut": 6.895238095238096,
+    "keep": 0.1230544006055515,
+    "left": 0.34285714285714286,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "polb/louvain",
+   "model": "polb-louvain-seed_0",
+   "n": 105,
+   "nodes": 105,
+   "trivial_fail": 0.0,
+   "agent_fail": 0.0,
+   "Agent": {
+    "cut": 1.161904761904762,
+    "keep": 0.7471239606953893,
+    "left": 0.8857142857142857,
+    "add": 0.7095238095238096
+   },
+   "Trivial": {
+    "cut": 6.276190476190476,
+    "keep": 0.157358694428575,
+    "left": 0.42857142857142855,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "polblogs/louvain",
+   "model": "polblogs-louvain-seed_0",
+   "n": 398,
+   "nodes": 400,
+   "trivial_fail": 0.0,
+   "agent_fail": 0.005,
+   "Agent": {
+    "cut": 0.022613065326633167,
+    "keep": 0.9786432160804021,
+    "left": 0.9798994974874372,
+    "add": 0.9973126306360107
+   },
+   "Trivial": {
+    "cut": 21.85175879396985,
+    "keep": 0.0849574265695353,
+    "left": 0.41708542713567837,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "vote/greedy",
+   "model": "vote-greedy-seed_0",
+   "n": 396,
+   "nodes": 400,
+   "trivial_fail": 0.01,
+   "agent_fail": 0.0,
+   "Agent": {
+    "cut": 3.106060606060606,
+    "keep": 0.28729630880869206,
+    "left": 0.5050505050505051,
+    "add": 0.008064516129032258
+   },
+   "Trivial": {
+    "cut": 3.6035353535353534,
+    "keep": 0.22562917968571028,
+    "left": 0.41414141414141414,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "vote/greedy",
+   "model": "vote-greedy-seed_1",
+   "n": 396,
+   "nodes": 400,
+   "trivial_fail": 0.01,
+   "agent_fail": 0.0,
+   "Agent": {
+    "cut": 1.4696969696969697,
+    "keep": 0.4438340340025145,
+    "left": 0.6161616161616161,
+    "add": 0.46752058554437326
+   },
+   "Trivial": {
+    "cut": 3.6035353535353534,
+    "keep": 0.22562917968571028,
+    "left": 0.41414141414141414,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "vote/greedy",
+   "model": "vote-greedy-seed_2",
+   "n": 362,
+   "nodes": 400,
+   "trivial_fail": 0.01,
+   "agent_fail": 0.0925,
+   "Agent": {
+    "cut": 0.0,
+    "keep": 1.0,
+    "left": 1.0,
+    "add": 1.0
+   },
+   "Trivial": {
+    "cut": 3.113259668508287,
+    "keep": 0.2404711219143229,
+    "left": 0.425414364640884,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "vote/greedy",
+   "model": "vote-greedy-seed_3",
+   "n": 363,
+   "nodes": 400,
+   "trivial_fail": 0.01,
+   "agent_fail": 0.09,
+   "Agent": {
+    "cut": 0.0,
+    "keep": 1.0,
+    "left": 1.0,
+    "add": 1.0
+   },
+   "Trivial": {
+    "cut": 3.0991735537190084,
+    "keep": 0.2420748352082753,
+    "left": 0.42699724517906334,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "vote/greedy",
+   "model": "vote-greedy-seed_4",
+   "n": 396,
+   "nodes": 400,
+   "trivial_fail": 0.01,
+   "agent_fail": 0.0,
+   "Agent": {
+    "cut": 1.3838383838383839,
+    "keep": 0.5210954867031704,
+    "left": 0.6843434343434344,
+    "add": 0.5351993214588634
+   },
+   "Trivial": {
+    "cut": 3.6035353535353534,
+    "keep": 0.22562917968571028,
+    "left": 0.41414141414141414,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "vote/greedy",
+   "model": "vote-greedy-seed_5",
+   "n": 396,
+   "nodes": 400,
+   "trivial_fail": 0.01,
+   "agent_fail": 0.0,
+   "Agent": {
+    "cut": 1.1035353535353536,
+    "keep": 0.7235903533911869,
+    "left": 0.8712121212121212,
+    "add": 0.601640838650866
+   },
+   "Trivial": {
+    "cut": 3.6035353535353534,
+    "keep": 0.22562917968571028,
+    "left": 0.41414141414141414,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "vote/greedy",
+   "model": "vote-greedy-seed_6",
+   "n": 392,
+   "nodes": 400,
+   "trivial_fail": 0.01,
+   "agent_fail": 0.0125,
+   "Agent": {
+    "cut": 0.288265306122449,
+    "keep": 0.9455633853648426,
+    "left": 0.9923469387755102,
+    "add": 0.9178181818181819
+   },
+   "Trivial": {
+    "cut": 3.614795918367347,
+    "keep": 0.22623083798182297,
+    "left": 0.41581632653061223,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "vote/greedy",
+   "model": "vote-greedy-seed_7",
+   "n": 386,
+   "nodes": 400,
+   "trivial_fail": 0.01,
+   "agent_fail": 0.03,
+   "Agent": {
+    "cut": 0.10362694300518134,
+    "keep": 0.9640870957661009,
+    "left": 0.9896373056994818,
+    "add": 0.968895800933126
+   },
+   "Trivial": {
+    "cut": 3.44300518134715,
+    "keep": 0.2300952699563739,
+    "left": 0.4170984455958549,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "vote/louvain",
+   "model": "vote-louvain-seed_0",
+   "n": 385,
+   "nodes": 400,
+   "trivial_fail": 0.035,
+   "agent_fail": 0.0025,
+   "Agent": {
+    "cut": 0.0,
+    "keep": 1.0,
+    "left": 1.0,
+    "add": 1.0
+   },
+   "Trivial": {
+    "cut": 3.335064935064935,
+    "keep": 0.23271289724762792,
+    "left": 0.43896103896103894,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "vote/louvain",
+   "model": "vote-louvain-seed_1",
+   "n": 388,
+   "nodes": 400,
+   "trivial_fail": 0.025,
+   "agent_fail": 0.005,
+   "Agent": {
+    "cut": 0.0,
+    "keep": 1.0,
+    "left": 1.0,
+    "add": 1.0
+   },
+   "Trivial": {
+    "cut": 3.1804123711340204,
+    "keep": 0.24201918230088548,
+    "left": 0.45103092783505155,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "vote/louvain",
+   "model": "vote-louvain-seed_2",
+   "n": 385,
+   "nodes": 400,
+   "trivial_fail": 0.0375,
+   "agent_fail": 0.0025,
+   "Agent": {
+    "cut": 3.0233766233766235,
+    "keep": 0.2526717643528177,
+    "left": 0.4675324675324675,
+    "add": 0.0403957131079967
+   },
+   "Trivial": {
+    "cut": 3.1792207792207794,
+    "keep": 0.23153679621969164,
+    "left": 0.43116883116883115,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "vote/louvain",
+   "model": "vote-louvain-seed_3",
+   "n": 388,
+   "nodes": 400,
+   "trivial_fail": 0.03,
+   "agent_fail": 0.0,
+   "Agent": {
+    "cut": 0.0,
+    "keep": 1.0,
+    "left": 1.0,
+    "add": 1.0
+   },
+   "Trivial": {
+    "cut": 3.100515463917526,
+    "keep": 0.2412428596062744,
+    "left": 0.44329896907216493,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "vote/louvain",
+   "model": "vote-louvain-seed_4",
+   "n": 391,
+   "nodes": 400,
+   "trivial_fail": 0.0225,
+   "agent_fail": 0.0,
+   "Agent": {
+    "cut": 0.0,
+    "keep": 1.0,
+    "left": 1.0,
+    "add": 1.0
+   },
+   "Trivial": {
+    "cut": 3.0767263427109977,
+    "keep": 0.2624055350597264,
+    "left": 0.46547314578005117,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "vote/louvain",
+   "model": "vote-louvain-seed_5",
+   "n": 379,
+   "nodes": 400,
+   "trivial_fail": 0.04,
+   "agent_fail": 0.0125,
+   "Agent": {
+    "cut": 0.0,
+    "keep": 1.0,
+    "left": 1.0,
+    "add": 1.0
+   },
+   "Trivial": {
+    "cut": 3.142480211081794,
+    "keep": 0.2325866970337765,
+    "left": 0.42744063324538256,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "vote/louvain",
+   "model": "vote-louvain-seed_6",
+   "n": 392,
+   "nodes": 400,
+   "trivial_fail": 0.02,
+   "agent_fail": 0.0,
+   "Agent": {
+    "cut": 3.0,
+    "keep": 0.2645221579440792,
+    "left": 0.47959183673469385,
+    "add": 0.030502885408079144
+   },
+   "Trivial": {
+    "cut": 3.11734693877551,
+    "keep": 0.2418530009477274,
+    "left": 0.4387755102040816,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "vote/louvain",
+   "model": "vote-louvain-seed_7",
+   "n": 392,
+   "nodes": 400,
+   "trivial_fail": 0.02,
+   "agent_fail": 0.0,
+   "Agent": {
+    "cut": 0.45153061224489793,
+    "keep": 0.65093537414966,
+    "left": 0.6658163265306123,
+    "add": 0.8278210116731517
+   },
+   "Trivial": {
+    "cut": 3.127551020408163,
+    "keep": 0.2380184333368566,
+    "left": 0.42857142857142855,
+    "add": 0.0
+   }
+  },
+  {
+   "cell": "words/louvain",
+   "model": "words-louvain-seed_0",
+   "n": 111,
+   "nodes": 112,
+   "trivial_fail": 0.008928571428571428,
+   "agent_fail": 0.0,
+   "Agent": {
+    "cut": 0.4774774774774775,
+    "keep": 0.7720613470613471,
+    "left": 0.8738738738738738,
+    "add": 0.6394557823129252
+   },
+   "Trivial": {
+    "cut": 1.3513513513513513,
+    "keep": 0.5102357852357852,
+    "left": 0.8018018018018018,
+    "add": 0.0
+   }
+  }
+ ],
+ "dense": [
+  {
+   "cell": "fb-75/louvain",
+   "model": "fb-75-louvain-seed_0",
+   "n": 100,
+   "nodes": 100,
+   "trivial_fail": 0.0,
+   "agent_fail": 0.0,
+   "Agent": {
+    "cut": 11.03,
+    "keep": 0.7218891790855188,
+    "left": 0.99,
+    "add": 0.045847750865051905
+   },
+   "Trivial": {
+    "cut": 12.53,
+    "keep": 0.6066973166071802,
+    "left": 0.93,
+    "add": 0.0
+   }
+  }
+ ]
+}

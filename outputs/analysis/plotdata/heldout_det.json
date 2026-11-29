@@ -1,0 +1,121 @@
+[
+ {
+  "dataset": "celegans",
+  "alg": "eigenvector",
+  "panel": "home",
+  "gen": -0.014159759546355732,
+  "other": -0.276658646167275
+ },
+ {
+  "dataset": "celegans",
+  "alg": "infomap",
+  "panel": "home",
+  "gen": 0.010452779780230292,
+  "other": 0.061133274375869295
+ },
+ {
+  "dataset": "email",
+  "alg": "infomap",
+  "panel": "home",
+  "gen": 0.0462295105446395,
+  "other": 0.00011146757844915367
+ },
+ {
+  "dataset": "football",
+  "alg": "eigenvector",
+  "panel": "home",
+  "gen": 0.038749398749398756,
+  "other": null
+ },
+ {
+  "dataset": "football",
+  "alg": "infomap",
+  "panel": "home",
+  "gen": 0.0005921115921116438,
+  "other": 0.0168584656084656
+ },
+ {
+  "dataset": "polb",
+  "alg": "eigenvector",
+  "panel": "home",
+  "gen": 0.14012804397695705,
+  "other": 0.08706303137281396
+ },
+ {
+  "dataset": "polb",
+  "alg": "infomap",
+  "panel": "home",
+  "gen": 0.13923789642322248,
+  "other": 0.12287703649007997
+ },
+ {
+  "dataset": "polblogs",
+  "alg": "eigenvector",
+  "panel": "home",
+  "gen": -0.08688687483555235,
+  "other": -0.09448516543384294
+ },
+ {
+  "dataset": "polblogs",
+  "alg": "infomap",
+  "panel": "home",
+  "gen": 0.1647899687097842,
+  "other": 0.28017868086858894
+ },
+ {
+  "dataset": "vote",
+  "alg": "infomap",
+  "panel": "home",
+  "gen": 0.05040190712788192,
+  "other": 0.000578030012961521
+ },
+ {
+  "dataset": "words",
+  "alg": "eigenvector",
+  "panel": "home",
+  "gen": -0.009290038937097844,
+  "other": -0.18538603833141665
+ },
+ {
+  "dataset": "words",
+  "alg": "infomap",
+  "panel": "home",
+  "gen": 0.18329853308844907,
+  "other": -0.18334411845546292
+ },
+ {
+  "dataset": "ca-grqc",
+  "alg": "infomap",
+  "panel": "vote",
+  "gen": 0.00493568711782344,
+  "other": -0.012294249889939138
+ },
+ {
+  "dataset": "email",
+  "alg": "infomap",
+  "panel": "vote",
+  "gen": 0.0462295105446395,
+  "other": -0.040261251520345494
+ },
+ {
+  "dataset": "p2p",
+  "alg": "infomap",
+  "panel": "vote",
+  "gen": 0.009699411699411686,
+  "other": -0.007516144444937108
+ },
+ {
+  "dataset": "polblogs",
+  "alg": "eigenvector",
+  "panel": "vote",
+  "gen": -0.08688687483555235,
+  "other": -0.06505143267187417
+ },
+ {
+  "dataset": "polblogs",
+  "alg": "infomap",
+  "panel": "vote",
+  "gen": 0.1647899687097842,
+  "other": 0.009546917263840113
+ }
+]

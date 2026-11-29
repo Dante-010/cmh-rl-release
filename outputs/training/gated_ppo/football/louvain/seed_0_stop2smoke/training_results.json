@@ -1,0 +1,103 @@
+{
+  "episodes": [
+    32,
+    60
+  ],
+  "train_sr": [
+    0.125,
+    0.10714285714285714
+  ],
+  "mean_reward": [
+    0.031520562770562775,
+    0.02157544836116265
+  ],
+  "mean_steps": [
+    7.125,
+    5.892857142857143
+  ],
+  "final_similarity": [
+    0.0,
+    0.0
+  ],
+  "add_ratio": [
+    1.0,
+    1.0
+  ],
+  "policy_loss": [
+    -0.0050291826343930365,
+    -0.009633013401815499
+  ],
+  "value_loss": [
+    0.03414914984622043,
+    0.006286985690974416
+  ],
+  "entropy": [
+    4.002798833964784,
+    3.793959195919853
+  ],
+  "clip_frac": [
+    0.12448559653151918,
+    0.13101604240224324
+  ],
+  "grad_norm": [
+    1.2636295936400885,
+    1.125466601208845
+  ],
+  "val": [
+    {
+      "sr": 0.8695652173913043,
+      "hiding_efficiency": 0.08175230566534915,
+      "mean_sim": 0.0,
+      "mean_steps": 9.695652173913043,
+      "mean_cost": 0.9055994729907774,
+      "k": 0.46014492753623193,
+      "n": 23,
+      "episode": 60
+    }
+  ],
+  "config": {
+    "total_episodes": 60,
+    "episodes_per_update": 32,
+    "gamma": 1.0,
+    "gae_lambda": 0.95,
+    "clip_eps": 0.2,
+    "k_epochs": 4,
+    "minibatch_size": 32,
+    "max_batch_edges": 300000,
+    "entropy_coeff": 0.01,
+    "seed": 0,
+    "mode_order": "free",
+    "run_tag": "stop2smoke",
+    "n_val_nodes": 23,
+    "edge_budget": 22,
+    "tau": 0.5,
+    "state_dim": 8,
+    "hidden_size": 128,
+    "num_layers": 2,
+    "heads": 4,
+    "local": false,
+    "arch": "single",
+    "encoder": "gatv2",
+    "eval_goal_check": "log",
+    "n_parameters": 102786,
+    "algo": "ppo",
+    "mode_prior": "none",
+    "legacy_features": false,
+    "drop_features": [],
+    "original_budget": false,
+    "reward_scheme": "horizon_normalized",
+    "budget_cap": 400,
+    "horizon_factor": 2.0,
+    "horizon_min": 10,
+    "patience": null,
+    "edge_dim": null,
+    "extra_node_features": [],
+    "overlap_goal": "one",
+    "stop_action": true,
+    "terminal": "he_k",
+    "init_ckpt": "/home/dante/code/tesis/codigo_tesis/community_membership_hiding/logs/gated_ppo/football/louvain/seed_0_rwhek/best.pth",
+    "freeze_actor": false,
+    "lm_feats": true,
+    "terminal_R": 3
+  }
+}

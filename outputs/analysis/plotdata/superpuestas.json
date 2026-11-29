@@ -1,0 +1,122 @@
+[
+ {
+  "dataset": "football",
+  "problem": "one",
+  "seed": "seed_0",
+  "sr": 1.0,
+  "he": 0.4928853754940713,
+  "triv_sr": 1.0,
+  "triv_he": 0.38478260869565206,
+  "n": 23
+ },
+ {
+  "dataset": "football",
+  "problem": "one",
+  "seed": "seed_1",
+  "sr": 1.0,
+  "he": 0.5656236275801494,
+  "triv_sr": 1.0,
+  "triv_he": 0.46922485726833546,
+  "n": 23
+ },
+ {
+  "dataset": "football",
+  "problem": "one",
+  "seed": "seed_2",
+  "sr": 1.0,
+  "he": 0.5440491875274486,
+  "triv_sr": 1.0,
+  "triv_he": 0.43790074659639877,
+  "n": 23
+ },
+ {
+  "dataset": "football",
+  "problem": "ovall",
+  "seed": "seed_0_ovall",
+  "sr": 1.0,
+  "he": 0.4351778656126483,
+  "triv_sr": 1.0,
+  "triv_he": 0.3072134387351778,
+  "n": 23
+ },
+ {
+  "dataset": "football",
+  "problem": "ovall",
+  "seed": "seed_1_ovall",
+  "sr": 1.0,
+  "he": 0.4426548089591569,
+  "triv_sr": 1.0,
+  "triv_he": 0.30716952129995606,
+  "n": 23
+ },
+ {
+  "dataset": "football",
+  "problem": "ovall",
+  "seed": "seed_2_ovall",
+  "sr": 0.0,
+  "he": 0.0,
+  "triv_sr": 1.0,
+  "triv_he": 0.3221783047870004,
+  "n": 23
+ },
+ {
+  "dataset": "polb",
+  "problem": "one",
+  "seed": "seed_0",
+  "sr": 1.0,
+  "he": 0.5141536796536796,
+  "triv_sr": 1.0,
+  "triv_he": 0.3117031024531024,
+  "n": 20
+ },
+ {
+  "dataset": "polb",
+  "problem": "one",
+  "seed": "seed_1",
+  "sr": 1.0,
+  "he": 0.5593657827679566,
+  "triv_sr": 1.0,
+  "triv_he": 0.32975066358762006,
+  "n": 20
+ },
+ {
+  "dataset": "polb",
+  "problem": "one",
+  "seed": "seed_2",
+  "sr": 1.0,
+  "he": 0.5276610195360195,
+  "triv_sr": 1.0,
+  "triv_he": 0.30849358974358976,
+  "n": 20
+ },
+ {
+  "dataset": "polb",
+  "problem": "ovall",
+  "seed": "seed_0_ovall",
+  "sr": 1.0,
+  "he": 0.5078203463203463,
+  "triv_sr": 1.0,
+  "triv_he": 0.2950364357864358,
+  "n": 20
+ },
+ {
+  "dataset": "polb",
+  "problem": "ovall",
+  "seed": "seed_1_ovall",
+  "sr": 1.0,
+  "he": 0.4978576206402293,
+  "triv_sr": 1.0,
+  "triv_he": 0.28085155544938156,
+  "n": 20
+ },
+ {
+  "dataset": "polb",
+  "problem": "ovall",
+  "seed": "seed_2_ovall",
+  "sr": 1.0,
+  "he": 0.4632264957264957,
+  "triv_sr": 1.0,
+  "triv_he": 0.22703754578754584,
+  "n": 20
+ }
+]

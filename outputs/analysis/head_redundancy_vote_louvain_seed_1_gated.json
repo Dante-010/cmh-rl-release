@@ -1,0 +1,22 @@
+{
+  "model": "logs/gated_ppo/vote/louvain/seed_1_gated/best.pth",
+  "dataset": "vote",
+  "alg": "louvain",
+  "n_states": 400,
+  "heads_rho_all_nodes": -0.9651893627282714,
+  "heads_rho_within_add_set": -0.9885213262918506,
+  "heads_rho_within_remove_set": -0.5337734503668955,
+  "distilled_rho_vs_add_head": 0.998103440644784,
+  "distilled_rho_vs_remove_head": 0.9953127465394834,
+  "n_add_sets": 400,
+  "n_remove_sets": 335,
+  "control_untrained_vs_add": -0.10715654391825946,
+  "control_untrained_vs_remove": 0.17729450718830497,
+  "control_untrained_sd_add": 0.8043924441074068,
+  "control_untrained_sd_remove": 0.5907858171836491,
+  "control_untrained_max_abs_add": 0.9756266199409559,
+  "control_untrained_max_abs_remove": 0.8432441537617547,
+  "control_untrained_n_inits": 5,
+  "control_random_targets_a": 0.0007192909557685539,
+  "control_random_targets_b": 0.07658427081349849
+}

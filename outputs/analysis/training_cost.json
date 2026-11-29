@@ -1,0 +1,123 @@
+[
+  {
+    "dataset": "kar",
+    "alg": "greedy",
+    "episodes": 300,
+    "models": [
+      "kar-greedy-seed_0",
+      "kar-greedy-seed_1",
+      "kar-greedy-seed_2"
+    ],
+    "N": 34,
+    "M": 78,
+    "ms_agent": 11.5,
+    "ms_drl": 32.4,
+    "ms_nabla": 24.3,
+    "train_s_mean": 223.4239537715912,
+    "train_s_min": 200.63305473327637,
+    "train_s_max": 253.69185256958008,
+    "train_episodes": [
+      8000
+    ],
+    "break_even_targets": 17454.99638840556
+  },
+  {
+    "dataset": "words",
+    "alg": "greedy",
+    "episodes": 300,
+    "models": [
+      "words-greedy-seed_0",
+      "words-greedy-seed_1",
+      "words-greedy-seed_2",
+      "words-greedy-seed_3",
+      "words-greedy-seed_4",
+      "words-greedy-seed_5",
+      "words-greedy-seed_6",
+      "words-greedy-seed_7"
+    ],
+    "N": 112,
+    "M": 425,
+    "ms_agent": 9.4,
+    "ms_drl": 88.7,
+    "ms_nabla": 17.1,
+    "train_s_mean": 187.2227233350277,
+    "train_s_min": 163.03141164779663,
+    "train_s_max": 241.6169114112854,
+    "train_episodes": [
+      8000
+    ],
+    "break_even_targets": 24314.639394159436
+  },
+  {
+    "dataset": "vote",
+    "alg": "greedy",
+    "episodes": 300,
+    "models": [
+      "vote-greedy-seed_0",
+      "vote-greedy-seed_1",
+      "vote-greedy-seed_2",
+      "vote-greedy-seed_3",
+      "vote-greedy-seed_4",
+      "vote-greedy-seed_5",
+      "vote-greedy-seed_6",
+      "vote-greedy-seed_7"
+    ],
+    "N": 889,
+    "M": 2914,
+    "ms_agent": 27.8,
+    "ms_drl": 412.3,
+    "ms_nabla": 72.0,
+    "train_s_mean": 1415.3643582165241,
+    "train_s_min": 1116.4652965068817,
+    "train_s_max": 1788.4578070640564,
+    "train_episodes": [
+      8000
+    ],
+    "break_even_targets": 32021.818059197376
+  },
+  {
+    "dataset": "pow",
+    "alg": "greedy",
+    "episodes": 300,
+    "models": [
+      "pow-greedy-seed_0",
+      "pow-greedy-seed_1",
+      "pow-greedy-seed_2",
+      "pow-greedy-seed_3",
+      "pow-greedy-seed_4",
+      "pow-greedy-seed_5"
+    ],
+    "N": 4941,
+    "M": 6594,
+    "ms_agent": 36.2,
+    "ms_drl": 292.5,
+    "ms_nabla": 98.1,
+    "train_s_mean": 1520.0836844444275,
+    "train_s_min": 1397.9988069534302,
+    "train_s_max": 1654.0933763980865,
+    "train_episodes": [
+      8000
+    ],
+    "break_even_targets": 24557.086986178154
+  },
+  {
+    "dataset": "fb-75",
+    "alg": "louvain",
+    "episodes": 15,
+    "models": [
+      "fb-75-louvain-seed_0"
+    ],
+    "N": 6370,
+    "M": 217654,
+    "ms_agent": 4110.4,
+    "ms_drl": 325425.2,
+    "ms_nabla": 22436.8,
+    "train_s_mean": 43028.144540309906,
+    "train_s_min": 43028.144540309906,
+    "train_s_max": 43028.144540309906,
+    "train_episodes": [
+      2000
+    ],
+    "break_even_targets": 2347.877626828504
+  }
+]
